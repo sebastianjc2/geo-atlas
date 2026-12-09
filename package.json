@@ -1,0 +1,26 @@
+{
+  "name": "geo-atlas",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "topojson-server": "^3.0.1",
+    "topojson-simplify": "^3.0.3",
+    "us-atlas": "^3.0.1",
+    "vite": "^8.4.0",
+    "world-atlas": "^2.0.2",
+    "world-countries": "^5.1.0"
+  },
+  "dependencies": {
+    "d3-geo": "^3.1.2",
+    "d3-selection": "^3.0.1",
+    "d3-zoom": "^3.0.1",
+    "flag-icons": "^7.7.0",
+    "topojson-client": "^3.1.0"
+  }
+}

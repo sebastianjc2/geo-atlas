@@ -1,0 +1,118 @@
+[
+  {
+    "id": "USA",
+    "name": "United States",
+    "cca2": "us",
+    "unitLabel": "States",
+    "count": 50,
+    "projection": "albersUsa",
+    "rotate": null,
+    "parallels": null,
+    "file": "./data/regions/USA.json"
+  },
+  {
+    "id": "MEX",
+    "name": "Mexico",
+    "cca2": "mx",
+    "unitLabel": "States",
+    "count": 32,
+    "projection": "mercator",
+    "rotate": null,
+    "parallels": null,
+    "file": "./data/regions/MEX.json"
+  },
+  {
+    "id": "IND",
+    "name": "India",
+    "cca2": "in",
+    "unitLabel": "States & UTs",
+    "count": 36,
+    "projection": "mercator",
+    "rotate": null,
+    "parallels": null,
+    "file": "./data/regions/IND.json"
+  },
+  {
+    "id": "CAN",
+    "name": "Canada",
+    "cca2": "ca",
+    "unitLabel": "Provinces & Territories",
+    "count": 13,
+    "projection": "conicConformal",
+    "rotate": [
+      96,
+      0
+    ],
+    "parallels": [
+      49,
+      77
+    ],
+    "file": "./data/regions/CAN.json"
+  },
+  {
+    "id": "BRA",
+    "name": "Brazil",
+    "cca2": "br",
+    "unitLabel": "States",
+    "count": 27,
+    "projection": "mercator",
+    "rotate": null,
+    "parallels": null,
+    "file": "./data/regions/BRA.json"
+  },
+  {
+    "id": "AUS",
+    "name": "Australia",
+    "cca2": "au",
+    "unitLabel": "States & Territories",
+    "count": 8,
+    "projection": "mercator",
+    "rotate": null,
+    "parallels": null,
+    "file": "./data/regions/AUS.json"
+  },
+  {
+    "id": "CHN",
+    "name": "China",
+    "cca2": "cn",
+    "unitLabel": "Provinces & Regions",
+    "count": 31,
+    "projection": "mercator",
+    "rotate": null,
+    "parallels": null,
+    "file": "./data/regions/CHN.json"
+  },
+  {
+    "id": "DEU",
+    "name": "Germany",
+    "cca2": "de",
+    "unitLabel": "States (Bundesländer)",
+    "count": 16,
+    "projection": "mercator",
+    "rotate": null,
+    "parallels": null,
+    "file": "./data/regions/DEU.json"
+  },
+  {
+    "id": "ESP",
+    "name": "Spain",
+    "cca2": "es",
+    "unitLabel": "Autonomous Communities",
+    "count": 17,
+    "projection": "mercator",
+    "rotate": null,
+    "parallels": null,
+    "file": "./data/regions/ESP.json"
+  },
+  {
+    "id": "JPN",
+    "name": "Japan",
+    "cca2": "jp",
+    "unitLabel": "Prefectures",
+    "count": 47,
+    "projection": "mercator",
+    "rotate": null,
+    "parallels": null,
+    "file": "./data/regions/JPN.json"
+  }
+]

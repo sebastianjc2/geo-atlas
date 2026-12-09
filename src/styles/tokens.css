@@ -1,0 +1,118 @@
+:root {
+  /* Palette: Modern Cartographic Atlas (Light) */
+  --bg: #f6f2e9;
+  --bg-subtle: #ede6d6;
+  --surface: #fffdf8;
+  --surface-raised: #ffffff;
+  --surface-hover: #f9f5ec;
+
+  --ink: #172330;
+  --ink-secondary: #4d5f70;
+  --ink-muted: #768594;
+
+  --border: #e1d8c5;
+  --border-strong: #c9bea6;
+
+  --accent: #1d5f7a;
+  --accent-hover: #15495e;
+  --accent-soft: #e3f0f5;
+  --accent-ink: #ffffff;
+
+  --terracotta: #c85a32;
+  --terracotta-soft: #f9eae4;
+
+  --success: #2a8560;
+  --success-soft: #e2f3eb;
+
+  --warning: #c8871e;
+  --warning-soft: #fbf1dc;
+
+  --danger: #c44332;
+  --danger-soft: #fbe8e5;
+
+  /* Map Palette */
+  --map-ocean: #dceaf2;
+  --map-ocean-deep: #cfe1ec;
+  --map-graticule: rgba(29, 95, 122, 0.13);
+  --map-land: #efe9d8;
+  --map-land-hover: #d8e5c5;
+  --map-land-context: #e5e0d1;
+  --map-stroke: #a9a18d;
+  --map-stroke-context: #cdc7b8;
+
+  --map-correct: #2c8a65;
+  --map-correct-2: #d8962e;
+  --map-wrong: #c84b31;
+  --map-active: #1d5f7a;
+  --map-hint: #d95d39;
+
+  /* Typography */
+  --font-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Shadows & Radii */
+  --shadow-sm: 0 1px 2px rgba(23, 35, 48, 0.05);
+  --shadow-md: 0 6px 20px rgba(23, 35, 48, 0.07), 0 1px 3px rgba(23, 35, 48, 0.04);
+  --shadow-lg: 0 16px 40px rgba(23, 35, 48, 0.11);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --nav-height: 64px;
+  --container-max: 1220px;
+}
+
+[data-theme='dark'] {
+  --bg: #0e1620;
+  --bg-subtle: #131e2c;
+  --surface: #162231;
+  --surface-raised: #1c2b3d;
+  --surface-hover: #1f3044;
+
+  --ink: #f1ede4;
+  --ink-secondary: #a7b6c6;
+  --ink-muted: #76889b;
+
+  --border: #25364a;
+  --border-strong: #364d66;
+
+  --accent: #3da5c8;
+  --accent-hover: #53b7d9;
+  --accent-soft: rgba(61, 165, 200, 0.15);
+  --accent-ink: #08131d;
+
+  --terracotta: #e37e58;
+  --terracotta-soft: rgba(227, 126, 88, 0.16);
+
+  --success: #3cb886;
+  --success-soft: rgba(60, 184, 134, 0.16);
+
+  --warning: #e6a83c;
+  --warning-soft: rgba(230, 168, 60, 0.16);
+
+  --danger: #e46657;
+  --danger-soft: rgba(228, 102, 87, 0.16);
+
+  /* Map Palette (Dark Explorer) */
+  --map-ocean: #0c1927;
+  --map-ocean-deep: #09131e;
+  --map-graticule: rgba(132, 178, 210, 0.1);
+  --map-land: #1f3144;
+  --map-land-hover: #2d4862;
+  --map-land-context: #162332;
+  --map-stroke: #3b536b;
+  --map-stroke-context: #24364a;
+
+  --map-correct: #37b382;
+  --map-correct-2: #e2a235;
+  --map-wrong: #dc5e4c;
+  --map-active: #3da5c8;
+  --map-hint: #f0835a;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.32);
+  --shadow-lg: 0 18px 46px rgba(0, 0, 0, 0.45);
+}

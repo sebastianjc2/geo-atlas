@@ -1,0 +1,5647 @@
+[
+  {
+    "id": "AFG",
+    "cca2": "af",
+    "name": "Afghanistan",
+    "capital": "Kabul",
+    "capitals": [
+      "Kabul"
+    ],
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "latlng": [
+      33,
+      65
+    ],
+    "area": 652230,
+    "aliases": [
+      "Afghanistan",
+      "Islamic Republic of Afghanistan",
+      "Afġānistān"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CHN",
+      "IRN",
+      "PAK",
+      "TJK",
+      "TKM",
+      "UZB"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "ALB",
+    "cca2": "al",
+    "name": "Albania",
+    "capital": "Tirana",
+    "capitals": [
+      "Tirana"
+    ],
+    "continent": "Europe",
+    "subregion": "Southeast Europe",
+    "latlng": [
+      41,
+      20
+    ],
+    "area": 28748,
+    "aliases": [
+      "Albania",
+      "Republic of Albania",
+      "Shqipëri",
+      "Shqipëria",
+      "Shqipnia"
+    ],
+    "needsDot": false,
+    "borders": [
+      "GRC",
+      "MKD",
+      "MNE",
+      "XKX"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "DZA",
+    "cca2": "dz",
+    "name": "Algeria",
+    "capital": "Algiers",
+    "capitals": [
+      "Algiers"
+    ],
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "latlng": [
+      28,
+      3
+    ],
+    "area": 2381741,
+    "aliases": [
+      "Algeria",
+      "People's Democratic Republic of Algeria",
+      "Dzayer",
+      "Algérie"
+    ],
+    "needsDot": false,
+    "borders": [
+      "LBY",
+      "MAR",
+      "MLI",
+      "MRT",
+      "NER",
+      "TUN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "AND",
+    "cca2": "ad",
+    "name": "Andorra",
+    "capital": "Andorra la Vella",
+    "capitals": [
+      "Andorra la Vella"
+    ],
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "latlng": [
+      42.5063,
+      1.5218
+    ],
+    "area": 468,
+    "aliases": [
+      "Andorra",
+      "Principality of Andorra",
+      "Principat d'Andorra"
+    ],
+    "needsDot": true,
+    "borders": [
+      "ESP",
+      "FRA"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "AGO",
+    "cca2": "ao",
+    "name": "Angola",
+    "capital": "Luanda",
+    "capitals": [
+      "Luanda"
+    ],
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "latlng": [
+      -12.5,
+      18.5
+    ],
+    "area": 1246700,
+    "aliases": [
+      "Angola",
+      "Republic of Angola",
+      "República de Angola",
+      "ʁɛpublika de an'ɡɔla"
+    ],
+    "needsDot": false,
+    "borders": [
+      "COD",
+      "COG",
+      "NAM",
+      "ZMB"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "ATG",
+    "cca2": "ag",
+    "name": "Antigua and Barbuda",
+    "capital": "Saint John's",
+    "capitals": [
+      "Saint John's"
+    ],
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "latlng": [
+      17.0608,
+      -61.7964
+    ],
+    "area": 442,
+    "aliases": [
+      "Antigua and Barbuda",
+      "Antigua",
+      "Antigua & Barbuda"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "ARG",
+    "cca2": "ar",
+    "name": "Argentina",
+    "capital": "Buenos Aires",
+    "capitals": [
+      "Buenos Aires"
+    ],
+    "continent": "South America",
+    "subregion": "South America",
+    "latlng": [
+      -34,
+      -64
+    ],
+    "area": 2780400,
+    "aliases": [
+      "Argentina",
+      "Argentine Republic",
+      "República Argentina"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "PRY",
+      "URY"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "ARM",
+    "cca2": "am",
+    "name": "Armenia",
+    "capital": "Yerevan",
+    "capitals": [
+      "Yerevan"
+    ],
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "latlng": [
+      40,
+      45
+    ],
+    "area": 29743,
+    "aliases": [
+      "Armenia",
+      "Republic of Armenia",
+      "Hayastan",
+      "Հայաստանի Հանրապետություն"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AZE",
+      "GEO",
+      "IRN",
+      "TUR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "AUS",
+    "cca2": "au",
+    "name": "Australia",
+    "capital": "Canberra",
+    "capitals": [
+      "Canberra"
+    ],
+    "continent": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "latlng": [
+      -25.2744,
+      133.7751
+    ],
+    "area": 7692024,
+    "aliases": [
+      "Australia",
+      "Commonwealth of Australia"
+    ],
+    "needsDot": false,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "AUT",
+    "cca2": "at",
+    "name": "Austria",
+    "capital": "Vienna",
+    "capitals": [
+      "Vienna"
+    ],
+    "continent": "Europe",
+    "subregion": "Central Europe",
+    "latlng": [
+      47.33333333,
+      13.33333333
+    ],
+    "area": 83871,
+    "aliases": [
+      "Austria",
+      "Republic of Austria",
+      "Osterreich",
+      "Oesterreich"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CHE",
+      "CZE",
+      "DEU",
+      "HUN",
+      "ITA",
+      "LIE",
+      "SVK",
+      "SVN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "AZE",
+    "cca2": "az",
+    "name": "Azerbaijan",
+    "capital": "Baku",
+    "capitals": [
+      "Baku"
+    ],
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "latlng": [
+      40.5,
+      47.5
+    ],
+    "area": 86600,
+    "aliases": [
+      "Azerbaijan",
+      "Republic of Azerbaijan",
+      "Azərbaycan Respublikası"
+    ],
+    "needsDot": false,
+    "borders": [
+      "ARM",
+      "GEO",
+      "IRN",
+      "RUS",
+      "TUR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "BHS",
+    "cca2": "bs",
+    "name": "Bahamas",
+    "capital": "Nassau",
+    "capitals": [
+      "Nassau"
+    ],
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "latlng": [
+      25.0343,
+      -77.3963
+    ],
+    "area": 13943,
+    "aliases": [
+      "Bahamas",
+      "Commonwealth of the Bahamas",
+      "The Bahamas"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "BHR",
+    "cca2": "bh",
+    "name": "Bahrain",
+    "capital": "Manama",
+    "capitals": [
+      "Manama"
+    ],
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "latlng": [
+      26.0667,
+      50.5577
+    ],
+    "area": 765,
+    "aliases": [
+      "Bahrain",
+      "Kingdom of Bahrain",
+      "Mamlakat al-Baḥrayn"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "BGD",
+    "cca2": "bd",
+    "name": "Bangladesh",
+    "capital": "Dhaka",
+    "capitals": [
+      "Dhaka"
+    ],
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "latlng": [
+      24,
+      90
+    ],
+    "area": 147570,
+    "aliases": [
+      "Bangladesh",
+      "People's Republic of Bangladesh",
+      "Gônôprôjatôntri Bangladesh"
+    ],
+    "needsDot": false,
+    "borders": [
+      "IND",
+      "MMR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "BRB",
+    "cca2": "bb",
+    "name": "Barbados",
+    "capital": "Bridgetown",
+    "capitals": [
+      "Bridgetown"
+    ],
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "latlng": [
+      13.1939,
+      -59.5432
+    ],
+    "area": 430,
+    "aliases": [
+      "Barbados"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "BLR",
+    "cca2": "by",
+    "name": "Belarus",
+    "capital": "Minsk",
+    "capitals": [
+      "Minsk"
+    ],
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "latlng": [
+      53,
+      28
+    ],
+    "area": 207600,
+    "aliases": [
+      "Belarus",
+      "Republic of Belarus",
+      "Bielaruś",
+      "Белоруссия",
+      "Республика Белоруссия"
+    ],
+    "needsDot": false,
+    "borders": [
+      "LTU",
+      "LVA",
+      "POL",
+      "RUS",
+      "UKR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "BEL",
+    "cca2": "be",
+    "name": "Belgium",
+    "capital": "Brussels",
+    "capitals": [
+      "Brussels"
+    ],
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "latlng": [
+      50.83333333,
+      4
+    ],
+    "area": 30528,
+    "aliases": [
+      "Belgium",
+      "Kingdom of Belgium",
+      "België",
+      "Belgie",
+      "Belgien",
+      "Belgique",
+      "Koninkrijk België",
+      "Royaume de Belgique",
+      "Königreich Belgien"
+    ],
+    "needsDot": false,
+    "borders": [
+      "DEU",
+      "FRA",
+      "LUX",
+      "NLD"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "BLZ",
+    "cca2": "bz",
+    "name": "Belize",
+    "capital": "Belmopan",
+    "capitals": [
+      "Belmopan"
+    ],
+    "continent": "North America",
+    "subregion": "Central America",
+    "latlng": [
+      17.1899,
+      -88.4976
+    ],
+    "area": 22966,
+    "aliases": [
+      "Belize"
+    ],
+    "needsDot": true,
+    "borders": [
+      "GTM",
+      "MEX"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "BEN",
+    "cca2": "bj",
+    "name": "Benin",
+    "capital": "Porto-Novo",
+    "capitals": [
+      "Porto-Novo",
+      "Cotonou"
+    ],
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "latlng": [
+      9.5,
+      2.25
+    ],
+    "area": 112622,
+    "aliases": [
+      "Benin",
+      "Republic of Benin",
+      "République du Bénin"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BFA",
+      "NER",
+      "NGA",
+      "TGO"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "BTN",
+    "cca2": "bt",
+    "name": "Bhutan",
+    "capital": "Thimphu",
+    "capitals": [
+      "Thimphu"
+    ],
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "latlng": [
+      27.5,
+      90.5
+    ],
+    "area": 38394,
+    "aliases": [
+      "Bhutan",
+      "Kingdom of Bhutan"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CHN",
+      "IND"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "BOL",
+    "cca2": "bo",
+    "name": "Bolivia",
+    "capital": "Sucre",
+    "capitals": [
+      "Sucre",
+      "La Paz"
+    ],
+    "continent": "South America",
+    "subregion": "South America",
+    "latlng": [
+      -17,
+      -65
+    ],
+    "area": 1098581,
+    "aliases": [
+      "Bolivia",
+      "Plurinational State of Bolivia",
+      "Buliwya",
+      "Wuliwya",
+      "Bolivia, Plurinational State of",
+      "Estado Plurinacional de Bolivia",
+      "Buliwya Mamallaqta",
+      "Wuliwya Suyu",
+      "Tetã Volívia"
+    ],
+    "needsDot": false,
+    "borders": [
+      "ARG",
+      "BRA",
+      "CHL",
+      "PER",
+      "PRY"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "BIH",
+    "cca2": "ba",
+    "name": "Bosnia and Herzegovina",
+    "capital": "Sarajevo",
+    "capitals": [
+      "Sarajevo"
+    ],
+    "continent": "Europe",
+    "subregion": "Southeast Europe",
+    "latlng": [
+      44,
+      18
+    ],
+    "area": 51209,
+    "aliases": [
+      "Bosnia and Herzegovina",
+      "Bosnia",
+      "Bosnia & Herzegovina",
+      "Bosnia-Herzegovina",
+      "Босна и Херцеговина"
+    ],
+    "needsDot": false,
+    "borders": [
+      "HRV",
+      "MNE",
+      "SRB"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "BWA",
+    "cca2": "bw",
+    "name": "Botswana",
+    "capital": "Gaborone",
+    "capitals": [
+      "Gaborone"
+    ],
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "latlng": [
+      -22,
+      24
+    ],
+    "area": 582000,
+    "aliases": [
+      "Botswana",
+      "Republic of Botswana",
+      "Lefatshe la Botswana"
+    ],
+    "needsDot": false,
+    "borders": [
+      "NAM",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "BRA",
+    "cca2": "br",
+    "name": "Brazil",
+    "capital": "Brasília",
+    "capitals": [
+      "Brasília"
+    ],
+    "continent": "South America",
+    "subregion": "South America",
+    "latlng": [
+      -10,
+      -55
+    ],
+    "area": 8515767,
+    "aliases": [
+      "Brazil",
+      "Federative Republic of Brazil",
+      "Brasil",
+      "República Federativa do Brasil"
+    ],
+    "needsDot": false,
+    "borders": [
+      "ARG",
+      "BOL",
+      "COL",
+      "GUY",
+      "PER",
+      "PRY",
+      "SUR",
+      "URY",
+      "VEN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "BRN",
+    "cca2": "bn",
+    "name": "Brunei",
+    "capital": "Bandar Seri Begawan",
+    "capitals": [
+      "Bandar Seri Begawan"
+    ],
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "latlng": [
+      4.5353,
+      114.7277
+    ],
+    "area": 5765,
+    "aliases": [
+      "Brunei",
+      "Nation of Brunei, Abode of Peace",
+      "Brunei Darussalam",
+      "Nation of Brunei",
+      "the Abode of Peace"
+    ],
+    "needsDot": true,
+    "borders": [
+      "MYS"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "BGR",
+    "cca2": "bg",
+    "name": "Bulgaria",
+    "capital": "Sofia",
+    "capitals": [
+      "Sofia"
+    ],
+    "continent": "Europe",
+    "subregion": "Southeast Europe",
+    "latlng": [
+      43,
+      25
+    ],
+    "area": 110879,
+    "aliases": [
+      "Bulgaria",
+      "Republic of Bulgaria",
+      "Република България"
+    ],
+    "needsDot": false,
+    "borders": [
+      "GRC",
+      "MKD",
+      "ROU",
+      "SRB",
+      "TUR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "BFA",
+    "cca2": "bf",
+    "name": "Burkina Faso",
+    "capital": "Ouagadougou",
+    "capitals": [
+      "Ouagadougou"
+    ],
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "latlng": [
+      13,
+      -2
+    ],
+    "area": 272967,
+    "aliases": [
+      "Burkina Faso"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BEN",
+      "CIV",
+      "GHA",
+      "MLI",
+      "NER",
+      "TGO"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "BDI",
+    "cca2": "bi",
+    "name": "Burundi",
+    "capital": "Gitega",
+    "capitals": [
+      "Gitega"
+    ],
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "latlng": [
+      -3.3731,
+      29.9189
+    ],
+    "area": 27834,
+    "aliases": [
+      "Burundi",
+      "Republic of Burundi",
+      "Republika y'Uburundi",
+      "République du Burundi"
+    ],
+    "needsDot": false,
+    "borders": [
+      "COD",
+      "RWA",
+      "TZA"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "CPV",
+    "cca2": "cv",
+    "name": "Cabo Verde",
+    "capital": "Praia",
+    "capitals": [
+      "Praia"
+    ],
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "latlng": [
+      16.0021,
+      -24.0132
+    ],
+    "area": 4033,
+    "aliases": [
+      "Cabo Verde",
+      "Cape Verde",
+      "Republic of Cabo Verde",
+      "República de Cabo Verde"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "KHM",
+    "cca2": "kh",
+    "name": "Cambodia",
+    "capital": "Phnom Penh",
+    "capitals": [
+      "Phnom Penh"
+    ],
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "latlng": [
+      13,
+      105
+    ],
+    "area": 181035,
+    "aliases": [
+      "Cambodia",
+      "Kingdom of Cambodia",
+      "Kampuchea"
+    ],
+    "needsDot": false,
+    "borders": [
+      "LAO",
+      "THA",
+      "VNM"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "CMR",
+    "cca2": "cm",
+    "name": "Cameroon",
+    "capital": "Yaoundé",
+    "capitals": [
+      "Yaoundé"
+    ],
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "latlng": [
+      6,
+      12
+    ],
+    "area": 475442,
+    "aliases": [
+      "Cameroon",
+      "Republic of Cameroon",
+      "République du Cameroun"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CAF",
+      "COG",
+      "GAB",
+      "GNQ",
+      "NGA",
+      "TCD"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "CAN",
+    "cca2": "ca",
+    "name": "Canada",
+    "capital": "Ottawa",
+    "capitals": [
+      "Ottawa"
+    ],
+    "continent": "North America",
+    "subregion": "North America",
+    "latlng": [
+      56.1304,
+      -106.3468
+    ],
+    "area": 9984670,
+    "aliases": [
+      "Canada"
+    ],
+    "needsDot": false,
+    "borders": [
+      "USA"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "CAF",
+    "cca2": "cf",
+    "name": "Central African Republic",
+    "capital": "Bangui",
+    "capitals": [
+      "Bangui"
+    ],
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "latlng": [
+      7,
+      21
+    ],
+    "area": 622984,
+    "aliases": [
+      "Central African Republic",
+      "CAR",
+      "République centrafricaine"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CMR",
+      "COD",
+      "COG",
+      "SDN",
+      "SSD",
+      "TCD"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "TCD",
+    "cca2": "td",
+    "name": "Chad",
+    "capital": "N'Djamena",
+    "capitals": [
+      "N'Djamena"
+    ],
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "latlng": [
+      15,
+      19
+    ],
+    "area": 1284000,
+    "aliases": [
+      "Chad",
+      "Republic of Chad",
+      "Tchad",
+      "République du Tchad"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CAF",
+      "CMR",
+      "LBY",
+      "NER",
+      "NGA",
+      "SDN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "CHL",
+    "cca2": "cl",
+    "name": "Chile",
+    "capital": "Santiago",
+    "capitals": [
+      "Santiago"
+    ],
+    "continent": "South America",
+    "subregion": "South America",
+    "latlng": [
+      -35.6751,
+      -71.543
+    ],
+    "area": 756102,
+    "aliases": [
+      "Chile",
+      "Republic of Chile",
+      "República de Chile"
+    ],
+    "needsDot": false,
+    "borders": [
+      "ARG",
+      "BOL",
+      "PER"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "CHN",
+    "cca2": "cn",
+    "name": "China",
+    "capital": "Beijing",
+    "capitals": [
+      "Beijing"
+    ],
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "latlng": [
+      35,
+      105
+    ],
+    "area": 9706961,
+    "aliases": [
+      "China",
+      "People's Republic of China",
+      "Zhōngguó",
+      "Zhongguo",
+      "Zhonghua",
+      "中华人民共和国",
+      "Zhōnghuá Rénmín Gònghéguó"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AFG",
+      "BTN",
+      "IND",
+      "KAZ",
+      "KGZ",
+      "LAO",
+      "MMR",
+      "MNG",
+      "NPL",
+      "PAK",
+      "PRK",
+      "RUS",
+      "TJK",
+      "VNM"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "COL",
+    "cca2": "co",
+    "name": "Colombia",
+    "capital": "Bogotá",
+    "capitals": [
+      "Bogotá"
+    ],
+    "continent": "South America",
+    "subregion": "South America",
+    "latlng": [
+      4,
+      -72
+    ],
+    "area": 1141748,
+    "aliases": [
+      "Colombia",
+      "Republic of Colombia",
+      "República de Colombia"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BRA",
+      "ECU",
+      "PAN",
+      "PER",
+      "VEN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "COM",
+    "cca2": "km",
+    "name": "Comoros",
+    "capital": "Moroni",
+    "capitals": [
+      "Moroni"
+    ],
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "latlng": [
+      -11.875,
+      43.8722
+    ],
+    "area": 1862,
+    "aliases": [
+      "Comoros",
+      "Union of the Comoros",
+      "Union des Comores",
+      "Udzima wa Komori",
+      "al-Ittiḥād al-Qumurī"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "CRI",
+    "cca2": "cr",
+    "name": "Costa Rica",
+    "capital": "San José",
+    "capitals": [
+      "San José"
+    ],
+    "continent": "North America",
+    "subregion": "Central America",
+    "latlng": [
+      10,
+      -84
+    ],
+    "area": 51100,
+    "aliases": [
+      "Costa Rica",
+      "Republic of Costa Rica",
+      "República de Costa Rica"
+    ],
+    "needsDot": false,
+    "borders": [
+      "NIC",
+      "PAN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "HRV",
+    "cca2": "hr",
+    "name": "Croatia",
+    "capital": "Zagreb",
+    "capitals": [
+      "Zagreb"
+    ],
+    "continent": "Europe",
+    "subregion": "Southeast Europe",
+    "latlng": [
+      45.16666666,
+      15.5
+    ],
+    "area": 56594,
+    "aliases": [
+      "Croatia",
+      "Republic of Croatia",
+      "Hrvatska",
+      "Republika Hrvatska"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BIH",
+      "HUN",
+      "MNE",
+      "SRB",
+      "SVN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "CUB",
+    "cca2": "cu",
+    "name": "Cuba",
+    "capital": "Havana",
+    "capitals": [
+      "Havana"
+    ],
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "latlng": [
+      21.5,
+      -80
+    ],
+    "area": 109884,
+    "aliases": [
+      "Cuba",
+      "Republic of Cuba",
+      "República de Cuba"
+    ],
+    "needsDot": false,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "CYP",
+    "cca2": "cy",
+    "name": "Cyprus",
+    "capital": "Nicosia",
+    "capitals": [
+      "Nicosia"
+    ],
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "latlng": [
+      35.1264,
+      33.4299
+    ],
+    "area": 9251,
+    "aliases": [
+      "Cyprus",
+      "Republic of Cyprus",
+      "Kýpros",
+      "Kıbrıs",
+      "Κυπριακή Δημοκρατία",
+      "Kıbrıs Cumhuriyeti"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "CZE",
+    "cca2": "cz",
+    "name": "Czechia",
+    "capital": "Prague",
+    "capitals": [
+      "Prague"
+    ],
+    "continent": "Europe",
+    "subregion": "Central Europe",
+    "latlng": [
+      49.75,
+      15.5
+    ],
+    "area": 78865,
+    "aliases": [
+      "Czechia",
+      "Czech Republic",
+      "Česká republika",
+      "Česko"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AUT",
+      "DEU",
+      "POL",
+      "SVK"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "DNK",
+    "cca2": "dk",
+    "name": "Denmark",
+    "capital": "Copenhagen",
+    "capitals": [
+      "Copenhagen"
+    ],
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "latlng": [
+      56,
+      10
+    ],
+    "area": 43094,
+    "aliases": [
+      "Denmark",
+      "Kingdom of Denmark",
+      "Danmark",
+      "Kongeriget Danmark"
+    ],
+    "needsDot": false,
+    "borders": [
+      "DEU"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "DJI",
+    "cca2": "dj",
+    "name": "Djibouti",
+    "capital": "Djibouti",
+    "capitals": [
+      "Djibouti"
+    ],
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "latlng": [
+      11.8251,
+      42.5903
+    ],
+    "area": 23200,
+    "aliases": [
+      "Djibouti",
+      "Republic of Djibouti",
+      "Jabuuti",
+      "Gabuuti",
+      "République de Djibouti",
+      "Gabuutih Ummuuno",
+      "Jamhuuriyadda Jabuuti"
+    ],
+    "needsDot": true,
+    "borders": [
+      "ERI",
+      "ETH",
+      "SOM"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "DMA",
+    "cca2": "dm",
+    "name": "Dominica",
+    "capital": "Roseau",
+    "capitals": [
+      "Roseau"
+    ],
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "latlng": [
+      15.415,
+      -61.371
+    ],
+    "area": 751,
+    "aliases": [
+      "Dominica",
+      "Commonwealth of Dominica",
+      "Dominique",
+      "Wai‘tu kubuli"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "DOM",
+    "cca2": "do",
+    "name": "Dominican Republic",
+    "capital": "Santo Domingo",
+    "capitals": [
+      "Santo Domingo"
+    ],
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "latlng": [
+      19,
+      -70.66666666
+    ],
+    "area": 48671,
+    "aliases": [
+      "Dominican Republic",
+      "DR"
+    ],
+    "needsDot": false,
+    "borders": [
+      "HTI"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "COD",
+    "cca2": "cd",
+    "name": "DR Congo",
+    "capital": "Kinshasa",
+    "capitals": [
+      "Kinshasa"
+    ],
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "latlng": [
+      0,
+      25
+    ],
+    "area": 2344858,
+    "aliases": [
+      "DR Congo",
+      "Democratic Republic of the Congo",
+      "DRC",
+      "Congo-Kinshasa",
+      "Zaire"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AGO",
+      "BDI",
+      "CAF",
+      "COG",
+      "RWA",
+      "SSD",
+      "TZA",
+      "UGA",
+      "ZMB"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "ECU",
+    "cca2": "ec",
+    "name": "Ecuador",
+    "capital": "Quito",
+    "capitals": [
+      "Quito"
+    ],
+    "continent": "South America",
+    "subregion": "South America",
+    "latlng": [
+      -2,
+      -77.5
+    ],
+    "area": 276841,
+    "aliases": [
+      "Ecuador",
+      "Republic of Ecuador",
+      "República del Ecuador"
+    ],
+    "needsDot": false,
+    "borders": [
+      "COL",
+      "PER"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "EGY",
+    "cca2": "eg",
+    "name": "Egypt",
+    "capital": "Cairo",
+    "capitals": [
+      "Cairo"
+    ],
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "latlng": [
+      27,
+      30
+    ],
+    "area": 1002450,
+    "aliases": [
+      "Egypt",
+      "Arab Republic of Egypt"
+    ],
+    "needsDot": false,
+    "borders": [
+      "ISR",
+      "LBY",
+      "PSE",
+      "SDN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "SLV",
+    "cca2": "sv",
+    "name": "El Salvador",
+    "capital": "San Salvador",
+    "capitals": [
+      "San Salvador"
+    ],
+    "continent": "North America",
+    "subregion": "Central America",
+    "latlng": [
+      13.7942,
+      -88.8965
+    ],
+    "area": 21041,
+    "aliases": [
+      "El Salvador",
+      "Republic of El Salvador",
+      "República de El Salvador"
+    ],
+    "needsDot": true,
+    "borders": [
+      "GTM",
+      "HND"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "GNQ",
+    "cca2": "gq",
+    "name": "Equatorial Guinea",
+    "capital": "Malabo",
+    "capitals": [
+      "Malabo"
+    ],
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "latlng": [
+      1.6508,
+      10.2679
+    ],
+    "area": 28051,
+    "aliases": [
+      "Equatorial Guinea",
+      "Republic of Equatorial Guinea",
+      "República de Guinea Ecuatorial",
+      "République de Guinée équatoriale",
+      "República da Guiné Equatorial"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CMR",
+      "GAB"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "ERI",
+    "cca2": "er",
+    "name": "Eritrea",
+    "capital": "Asmara",
+    "capitals": [
+      "Asmara"
+    ],
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "latlng": [
+      15,
+      39
+    ],
+    "area": 117600,
+    "aliases": [
+      "Eritrea",
+      "State of Eritrea",
+      "ሃገረ ኤርትራ",
+      "Dawlat Iritriyá",
+      "ʾErtrā",
+      "Iritriyā"
+    ],
+    "needsDot": false,
+    "borders": [
+      "DJI",
+      "ETH",
+      "SDN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "EST",
+    "cca2": "ee",
+    "name": "Estonia",
+    "capital": "Tallinn",
+    "capitals": [
+      "Tallinn"
+    ],
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "latlng": [
+      59,
+      26
+    ],
+    "area": 45227,
+    "aliases": [
+      "Estonia",
+      "Republic of Estonia",
+      "Eesti",
+      "Eesti Vabariik"
+    ],
+    "needsDot": false,
+    "borders": [
+      "LVA",
+      "RUS"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "SWZ",
+    "cca2": "sz",
+    "name": "Eswatini",
+    "capital": "Mbabane",
+    "capitals": [
+      "Mbabane",
+      "Lobamba"
+    ],
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "latlng": [
+      -26.5225,
+      31.4659
+    ],
+    "area": 17364,
+    "aliases": [
+      "Eswatini",
+      "Kingdom of Eswatini",
+      "Swaziland",
+      "weSwatini",
+      "Swatini",
+      "Ngwane",
+      "Umbuso weSwatini"
+    ],
+    "needsDot": true,
+    "borders": [
+      "MOZ",
+      "ZAF"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "ETH",
+    "cca2": "et",
+    "name": "Ethiopia",
+    "capital": "Addis Ababa",
+    "capitals": [
+      "Addis Ababa"
+    ],
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "latlng": [
+      8,
+      38
+    ],
+    "area": 1104300,
+    "aliases": [
+      "Ethiopia",
+      "Federal Democratic Republic of Ethiopia",
+      "ʾĪtyōṗṗyā",
+      "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ"
+    ],
+    "needsDot": false,
+    "borders": [
+      "DJI",
+      "ERI",
+      "KEN",
+      "SDN",
+      "SOM",
+      "SSD"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "FJI",
+    "cca2": "fj",
+    "name": "Fiji",
+    "capital": "Suva",
+    "capitals": [
+      "Suva"
+    ],
+    "continent": "Oceania",
+    "subregion": "Melanesia",
+    "latlng": [
+      -17.7134,
+      178.065
+    ],
+    "area": 18272,
+    "aliases": [
+      "Fiji",
+      "Republic of Fiji",
+      "Viti",
+      "Matanitu ko Viti",
+      "Fijī Gaṇarājya"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "FIN",
+    "cca2": "fi",
+    "name": "Finland",
+    "capital": "Helsinki",
+    "capitals": [
+      "Helsinki"
+    ],
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "latlng": [
+      64,
+      26
+    ],
+    "area": 338424,
+    "aliases": [
+      "Finland",
+      "Republic of Finland",
+      "Suomi",
+      "Suomen tasavalta",
+      "Republiken Finland"
+    ],
+    "needsDot": false,
+    "borders": [
+      "NOR",
+      "RUS",
+      "SWE"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "FRA",
+    "cca2": "fr",
+    "name": "France",
+    "capital": "Paris",
+    "capitals": [
+      "Paris"
+    ],
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "latlng": [
+      46.6034,
+      2.2137
+    ],
+    "area": 551695,
+    "aliases": [
+      "France",
+      "French Republic",
+      "République française"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AND",
+      "BEL",
+      "CHE",
+      "DEU",
+      "ESP",
+      "ITA",
+      "LUX",
+      "MCO"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "GAB",
+    "cca2": "ga",
+    "name": "Gabon",
+    "capital": "Libreville",
+    "capitals": [
+      "Libreville"
+    ],
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "latlng": [
+      -1,
+      11.75
+    ],
+    "area": 267668,
+    "aliases": [
+      "Gabon",
+      "Gabonese Republic",
+      "République Gabonaise"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CMR",
+      "COG",
+      "GNQ"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "GMB",
+    "cca2": "gm",
+    "name": "Gambia",
+    "capital": "Banjul",
+    "capitals": [
+      "Banjul"
+    ],
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "latlng": [
+      13.4432,
+      -15.3101
+    ],
+    "area": 10689,
+    "aliases": [
+      "Gambia",
+      "Republic of the Gambia",
+      "The Gambia"
+    ],
+    "needsDot": true,
+    "borders": [
+      "SEN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "GEO",
+    "cca2": "ge",
+    "name": "Georgia",
+    "capital": "Tbilisi",
+    "capitals": [
+      "Tbilisi"
+    ],
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "latlng": [
+      42,
+      43.5
+    ],
+    "area": 69700,
+    "aliases": [
+      "Georgia",
+      "Sakartvelo"
+    ],
+    "needsDot": false,
+    "borders": [
+      "ARM",
+      "AZE",
+      "RUS",
+      "TUR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "DEU",
+    "cca2": "de",
+    "name": "Germany",
+    "capital": "Berlin",
+    "capitals": [
+      "Berlin"
+    ],
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "latlng": [
+      51,
+      9
+    ],
+    "area": 357114,
+    "aliases": [
+      "Germany",
+      "Federal Republic of Germany",
+      "Bundesrepublik Deutschland"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AUT",
+      "BEL",
+      "CHE",
+      "CZE",
+      "DNK",
+      "FRA",
+      "LUX",
+      "NLD",
+      "POL"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "GHA",
+    "cca2": "gh",
+    "name": "Ghana",
+    "capital": "Accra",
+    "capitals": [
+      "Accra"
+    ],
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "latlng": [
+      8,
+      -2
+    ],
+    "area": 238533,
+    "aliases": [
+      "Ghana",
+      "Republic of Ghana"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BFA",
+      "CIV",
+      "TGO"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "GRC",
+    "cca2": "gr",
+    "name": "Greece",
+    "capital": "Athens",
+    "capitals": [
+      "Athens"
+    ],
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "latlng": [
+      39,
+      22
+    ],
+    "area": 131990,
+    "aliases": [
+      "Greece",
+      "Hellenic Republic",
+      "Elláda",
+      "Ελληνική Δημοκρατία"
+    ],
+    "needsDot": false,
+    "borders": [
+      "ALB",
+      "BGR",
+      "MKD",
+      "TUR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "GRD",
+    "cca2": "gd",
+    "name": "Grenada",
+    "capital": "St. George's",
+    "capitals": [
+      "St. George's"
+    ],
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "latlng": [
+      12.1165,
+      -61.679
+    ],
+    "area": 344,
+    "aliases": [
+      "Grenada"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "GTM",
+    "cca2": "gt",
+    "name": "Guatemala",
+    "capital": "Guatemala City",
+    "capitals": [
+      "Guatemala City"
+    ],
+    "continent": "North America",
+    "subregion": "Central America",
+    "latlng": [
+      15.5,
+      -90.25
+    ],
+    "area": 108889,
+    "aliases": [
+      "Guatemala",
+      "Republic of Guatemala"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BLZ",
+      "HND",
+      "MEX",
+      "SLV"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "GIN",
+    "cca2": "gn",
+    "name": "Guinea",
+    "capital": "Conakry",
+    "capitals": [
+      "Conakry"
+    ],
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "latlng": [
+      11,
+      -10
+    ],
+    "area": 245857,
+    "aliases": [
+      "Guinea",
+      "Republic of Guinea",
+      "République de Guinée"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CIV",
+      "GNB",
+      "LBR",
+      "MLI",
+      "SEN",
+      "SLE"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "GNB",
+    "cca2": "gw",
+    "name": "Guinea-Bissau",
+    "capital": "Bissau",
+    "capitals": [
+      "Bissau"
+    ],
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "latlng": [
+      11.8037,
+      -15.1804
+    ],
+    "area": 36125,
+    "aliases": [
+      "Guinea-Bissau",
+      "Republic of Guinea-Bissau",
+      "República da Guiné-Bissau"
+    ],
+    "needsDot": false,
+    "borders": [
+      "GIN",
+      "SEN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "GUY",
+    "cca2": "gy",
+    "name": "Guyana",
+    "capital": "Georgetown",
+    "capitals": [
+      "Georgetown"
+    ],
+    "continent": "South America",
+    "subregion": "South America",
+    "latlng": [
+      5,
+      -59
+    ],
+    "area": 214969,
+    "aliases": [
+      "Guyana",
+      "Co-operative Republic of Guyana"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BRA",
+      "SUR",
+      "VEN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "HTI",
+    "cca2": "ht",
+    "name": "Haiti",
+    "capital": "Port-au-Prince",
+    "capitals": [
+      "Port-au-Prince"
+    ],
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "latlng": [
+      19,
+      -72.41666666
+    ],
+    "area": 27750,
+    "aliases": [
+      "Haiti",
+      "Republic of Haiti",
+      "République d'Haïti",
+      "Repiblik Ayiti"
+    ],
+    "needsDot": true,
+    "borders": [
+      "DOM"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "HND",
+    "cca2": "hn",
+    "name": "Honduras",
+    "capital": "Tegucigalpa",
+    "capitals": [
+      "Tegucigalpa"
+    ],
+    "continent": "North America",
+    "subregion": "Central America",
+    "latlng": [
+      15,
+      -86.5
+    ],
+    "area": 112492,
+    "aliases": [
+      "Honduras",
+      "Republic of Honduras",
+      "República de Honduras"
+    ],
+    "needsDot": false,
+    "borders": [
+      "GTM",
+      "NIC",
+      "SLV"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "HUN",
+    "cca2": "hu",
+    "name": "Hungary",
+    "capital": "Budapest",
+    "capitals": [
+      "Budapest"
+    ],
+    "continent": "Europe",
+    "subregion": "Central Europe",
+    "latlng": [
+      47,
+      20
+    ],
+    "area": 93028,
+    "aliases": [
+      "Hungary"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AUT",
+      "HRV",
+      "ROU",
+      "SRB",
+      "SVK",
+      "SVN",
+      "UKR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "ISL",
+    "cca2": "is",
+    "name": "Iceland",
+    "capital": "Reykjavik",
+    "capitals": [
+      "Reykjavik"
+    ],
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "latlng": [
+      65,
+      -18
+    ],
+    "area": 103000,
+    "aliases": [
+      "Iceland",
+      "Island",
+      "Lýðveldið Ísland"
+    ],
+    "needsDot": false,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "IND",
+    "cca2": "in",
+    "name": "India",
+    "capital": "New Delhi",
+    "capitals": [
+      "New Delhi"
+    ],
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "latlng": [
+      20,
+      77
+    ],
+    "area": 3287590,
+    "aliases": [
+      "India",
+      "Republic of India",
+      "Bhārat",
+      "Bharat Ganrajya",
+      "இந்தியா"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BGD",
+      "BTN",
+      "CHN",
+      "LKA",
+      "MMR",
+      "NPL",
+      "PAK"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "IDN",
+    "cca2": "id",
+    "name": "Indonesia",
+    "capital": "Jakarta",
+    "capitals": [
+      "Jakarta"
+    ],
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "latlng": [
+      -2.5489,
+      118.0149
+    ],
+    "area": 1904569,
+    "aliases": [
+      "Indonesia",
+      "Republic of Indonesia",
+      "Republik Indonesia"
+    ],
+    "needsDot": false,
+    "borders": [
+      "MYS",
+      "PNG",
+      "TLS"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "IRN",
+    "cca2": "ir",
+    "name": "Iran",
+    "capital": "Tehran",
+    "capitals": [
+      "Tehran"
+    ],
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "latlng": [
+      32,
+      53
+    ],
+    "area": 1648195,
+    "aliases": [
+      "Iran",
+      "Islamic Republic of Iran",
+      "Jomhuri-ye Eslāmi-ye Irān"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AFG",
+      "ARM",
+      "AZE",
+      "IRQ",
+      "PAK",
+      "TKM",
+      "TUR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "IRQ",
+    "cca2": "iq",
+    "name": "Iraq",
+    "capital": "Baghdad",
+    "capitals": [
+      "Baghdad"
+    ],
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "latlng": [
+      33,
+      44
+    ],
+    "area": 438317,
+    "aliases": [
+      "Iraq",
+      "Republic of Iraq",
+      "Jumhūriyyat al-‘Irāq"
+    ],
+    "needsDot": false,
+    "borders": [
+      "IRN",
+      "JOR",
+      "KWT",
+      "SAU",
+      "SYR",
+      "TUR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "IRL",
+    "cca2": "ie",
+    "name": "Ireland",
+    "capital": "Dublin",
+    "capitals": [
+      "Dublin"
+    ],
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "latlng": [
+      53,
+      -8
+    ],
+    "area": 70273,
+    "aliases": [
+      "Ireland",
+      "Republic of Ireland",
+      "Éire",
+      "Poblacht na hÉireann"
+    ],
+    "needsDot": false,
+    "borders": [
+      "GBR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "ISR",
+    "cca2": "il",
+    "name": "Israel",
+    "capital": "Jerusalem",
+    "capitals": [
+      "Jerusalem"
+    ],
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "latlng": [
+      31.47,
+      35.13
+    ],
+    "area": 20770,
+    "aliases": [
+      "Israel",
+      "State of Israel",
+      "Medīnat Yisrā'el"
+    ],
+    "needsDot": true,
+    "borders": [
+      "EGY",
+      "JOR",
+      "LBN",
+      "PSE",
+      "SYR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "ITA",
+    "cca2": "it",
+    "name": "Italy",
+    "capital": "Rome",
+    "capitals": [
+      "Rome"
+    ],
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "latlng": [
+      42.83333333,
+      12.83333333
+    ],
+    "area": 301336,
+    "aliases": [
+      "Italy",
+      "Italian Republic",
+      "Repubblica italiana"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AUT",
+      "CHE",
+      "FRA",
+      "SMR",
+      "SVN",
+      "VAT"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "CIV",
+    "cca2": "ci",
+    "name": "Ivory Coast",
+    "capital": "Yamoussoukro",
+    "capitals": [
+      "Yamoussoukro",
+      "Abidjan"
+    ],
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "latlng": [
+      8,
+      -5
+    ],
+    "area": 322463,
+    "aliases": [
+      "Ivory Coast",
+      "Republic of Côte d'Ivoire",
+      "Cote d'Ivoire",
+      "Côte d’Ivoire",
+      "Côte d'Ivoire",
+      "République de Côte d'Ivoire"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BFA",
+      "GHA",
+      "GIN",
+      "LBR",
+      "MLI"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "JAM",
+    "cca2": "jm",
+    "name": "Jamaica",
+    "capital": "Kingston",
+    "capitals": [
+      "Kingston"
+    ],
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "latlng": [
+      18.1096,
+      -77.2975
+    ],
+    "area": 10991,
+    "aliases": [
+      "Jamaica"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "JPN",
+    "cca2": "jp",
+    "name": "Japan",
+    "capital": "Tokyo",
+    "capitals": [
+      "Tokyo"
+    ],
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "latlng": [
+      36.2048,
+      138.2529
+    ],
+    "area": 377930,
+    "aliases": [
+      "Japan",
+      "Nippon",
+      "Nihon"
+    ],
+    "needsDot": false,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "JOR",
+    "cca2": "jo",
+    "name": "Jordan",
+    "capital": "Amman",
+    "capitals": [
+      "Amman"
+    ],
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "latlng": [
+      31,
+      36
+    ],
+    "area": 89342,
+    "aliases": [
+      "Jordan",
+      "Hashemite Kingdom of Jordan",
+      "al-Mamlakah al-Urdunīyah al-Hāshimīyah"
+    ],
+    "needsDot": false,
+    "borders": [
+      "IRQ",
+      "ISR",
+      "PSE",
+      "SAU",
+      "SYR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "KAZ",
+    "cca2": "kz",
+    "name": "Kazakhstan",
+    "capital": "Astana",
+    "capitals": [
+      "Astana"
+    ],
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "latlng": [
+      48,
+      68
+    ],
+    "area": 2724900,
+    "aliases": [
+      "Kazakhstan",
+      "Republic of Kazakhstan",
+      "Qazaqstan",
+      "Казахстан",
+      "Қазақстан Республикасы",
+      "Qazaqstan Respublïkası",
+      "Республика Казахстан",
+      "Respublika Kazakhstan"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CHN",
+      "KGZ",
+      "RUS",
+      "TKM",
+      "UZB"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "KEN",
+    "cca2": "ke",
+    "name": "Kenya",
+    "capital": "Nairobi",
+    "capitals": [
+      "Nairobi"
+    ],
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "latlng": [
+      1,
+      38
+    ],
+    "area": 580367,
+    "aliases": [
+      "Kenya",
+      "Republic of Kenya",
+      "Jamhuri ya Kenya"
+    ],
+    "needsDot": false,
+    "borders": [
+      "ETH",
+      "SOM",
+      "SSD",
+      "TZA",
+      "UGA"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "KIR",
+    "cca2": "ki",
+    "name": "Kiribati",
+    "capital": "South Tarawa",
+    "capitals": [
+      "South Tarawa"
+    ],
+    "continent": "Oceania",
+    "subregion": "Micronesia",
+    "latlng": [
+      1.4518,
+      172.9717
+    ],
+    "area": 811,
+    "aliases": [
+      "Kiribati",
+      "Independent and Sovereign Republic of Kiribati",
+      "Ribaberiki Kiribati"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "XKX",
+    "cca2": "xk",
+    "name": "Kosovo",
+    "capital": "Pristina",
+    "capitals": [
+      "Pristina"
+    ],
+    "continent": "Europe",
+    "subregion": "Southeast Europe",
+    "latlng": [
+      42.6026,
+      20.903
+    ],
+    "area": 10908,
+    "aliases": [
+      "Kosovo",
+      "Republic of Kosovo",
+      "Република Косово"
+    ],
+    "needsDot": true,
+    "borders": [
+      "ALB",
+      "MKD",
+      "MNE",
+      "SRB"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "KWT",
+    "cca2": "kw",
+    "name": "Kuwait",
+    "capital": "Kuwait City",
+    "capitals": [
+      "Kuwait City"
+    ],
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "latlng": [
+      29.3117,
+      47.4818
+    ],
+    "area": 17818,
+    "aliases": [
+      "Kuwait",
+      "State of Kuwait",
+      "Dawlat al-Kuwait"
+    ],
+    "needsDot": true,
+    "borders": [
+      "IRQ",
+      "SAU"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "KGZ",
+    "cca2": "kg",
+    "name": "Kyrgyzstan",
+    "capital": "Bishkek",
+    "capitals": [
+      "Bishkek"
+    ],
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "latlng": [
+      41,
+      75
+    ],
+    "area": 199951,
+    "aliases": [
+      "Kyrgyzstan",
+      "Kyrgyz Republic",
+      "Киргизия",
+      "Кыргыз Республикасы",
+      "Kyrgyz Respublikasy"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CHN",
+      "KAZ",
+      "TJK",
+      "UZB"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "LAO",
+    "cca2": "la",
+    "name": "Laos",
+    "capital": "Vientiane",
+    "capitals": [
+      "Vientiane"
+    ],
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "latlng": [
+      18,
+      105
+    ],
+    "area": 236800,
+    "aliases": [
+      "Laos",
+      "Lao People's Democratic Republic",
+      "Sathalanalat Paxathipatai Paxaxon Lao"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CHN",
+      "KHM",
+      "MMR",
+      "THA",
+      "VNM"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "LVA",
+    "cca2": "lv",
+    "name": "Latvia",
+    "capital": "Riga",
+    "capitals": [
+      "Riga"
+    ],
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "latlng": [
+      57,
+      25
+    ],
+    "area": 64559,
+    "aliases": [
+      "Latvia",
+      "Republic of Latvia",
+      "Latvijas Republika"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BLR",
+      "EST",
+      "LTU",
+      "RUS"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "LBN",
+    "cca2": "lb",
+    "name": "Lebanon",
+    "capital": "Beirut",
+    "capitals": [
+      "Beirut"
+    ],
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "latlng": [
+      33.8547,
+      35.8623
+    ],
+    "area": 10452,
+    "aliases": [
+      "Lebanon",
+      "Lebanese Republic",
+      "Al-Jumhūrīyah Al-Libnānīyah"
+    ],
+    "needsDot": true,
+    "borders": [
+      "ISR",
+      "SYR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "LSO",
+    "cca2": "ls",
+    "name": "Lesotho",
+    "capital": "Maseru",
+    "capitals": [
+      "Maseru"
+    ],
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "latlng": [
+      -29.61,
+      28.2336
+    ],
+    "area": 30355,
+    "aliases": [
+      "Lesotho",
+      "Kingdom of Lesotho",
+      "Muso oa Lesotho"
+    ],
+    "needsDot": false,
+    "borders": [
+      "ZAF"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "LBR",
+    "cca2": "lr",
+    "name": "Liberia",
+    "capital": "Monrovia",
+    "capitals": [
+      "Monrovia"
+    ],
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "latlng": [
+      6.5,
+      -9.5
+    ],
+    "area": 111369,
+    "aliases": [
+      "Liberia",
+      "Republic of Liberia"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CIV",
+      "GIN",
+      "SLE"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "LBY",
+    "cca2": "ly",
+    "name": "Libya",
+    "capital": "Tripoli",
+    "capitals": [
+      "Tripoli"
+    ],
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "latlng": [
+      25,
+      17
+    ],
+    "area": 1759540,
+    "aliases": [
+      "Libya",
+      "State of Libya",
+      "Dawlat Libya"
+    ],
+    "needsDot": false,
+    "borders": [
+      "DZA",
+      "EGY",
+      "NER",
+      "SDN",
+      "TCD",
+      "TUN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "LIE",
+    "cca2": "li",
+    "name": "Liechtenstein",
+    "capital": "Vaduz",
+    "capitals": [
+      "Vaduz"
+    ],
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "latlng": [
+      47.166,
+      9.5554
+    ],
+    "area": 160,
+    "aliases": [
+      "Liechtenstein",
+      "Principality of Liechtenstein",
+      "Fürstentum Liechtenstein"
+    ],
+    "needsDot": true,
+    "borders": [
+      "AUT",
+      "CHE"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "LTU",
+    "cca2": "lt",
+    "name": "Lithuania",
+    "capital": "Vilnius",
+    "capitals": [
+      "Vilnius"
+    ],
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "latlng": [
+      56,
+      24
+    ],
+    "area": 65300,
+    "aliases": [
+      "Lithuania",
+      "Republic of Lithuania",
+      "Lietuvos Respublika"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BLR",
+      "LVA",
+      "POL",
+      "RUS"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "LUX",
+    "cca2": "lu",
+    "name": "Luxembourg",
+    "capital": "Luxembourg",
+    "capitals": [
+      "Luxembourg"
+    ],
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "latlng": [
+      49.8153,
+      6.1296
+    ],
+    "area": 2586,
+    "aliases": [
+      "Luxembourg",
+      "Grand Duchy of Luxembourg",
+      "Grand-Duché de Luxembourg",
+      "Großherzogtum Luxemburg",
+      "Groussherzogtum Lëtzebuerg"
+    ],
+    "needsDot": true,
+    "borders": [
+      "BEL",
+      "DEU",
+      "FRA"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "MDG",
+    "cca2": "mg",
+    "name": "Madagascar",
+    "capital": "Antananarivo",
+    "capitals": [
+      "Antananarivo"
+    ],
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "latlng": [
+      -20,
+      47
+    ],
+    "area": 587041,
+    "aliases": [
+      "Madagascar",
+      "Republic of Madagascar",
+      "Repoblikan'i Madagasikara",
+      "République de Madagascar"
+    ],
+    "needsDot": false,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "MWI",
+    "cca2": "mw",
+    "name": "Malawi",
+    "capital": "Lilongwe",
+    "capitals": [
+      "Lilongwe"
+    ],
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "latlng": [
+      -13.5,
+      34
+    ],
+    "area": 118484,
+    "aliases": [
+      "Malawi",
+      "Republic of Malawi"
+    ],
+    "needsDot": false,
+    "borders": [
+      "MOZ",
+      "TZA",
+      "ZMB"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "MYS",
+    "cca2": "my",
+    "name": "Malaysia",
+    "capital": "Kuala Lumpur",
+    "capitals": [
+      "Kuala Lumpur",
+      "Putrajaya"
+    ],
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "latlng": [
+      4.2105,
+      101.9758
+    ],
+    "area": 330803,
+    "aliases": [
+      "Malaysia"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BRN",
+      "IDN",
+      "THA"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "MDV",
+    "cca2": "mv",
+    "name": "Maldives",
+    "capital": "Malé",
+    "capitals": [
+      "Malé"
+    ],
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "latlng": [
+      3.2028,
+      73.2207
+    ],
+    "area": 300,
+    "aliases": [
+      "Maldives",
+      "Republic of the Maldives",
+      "Maldive Islands",
+      "Dhivehi Raajjeyge Jumhooriyya"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "MLI",
+    "cca2": "ml",
+    "name": "Mali",
+    "capital": "Bamako",
+    "capitals": [
+      "Bamako"
+    ],
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "latlng": [
+      17,
+      -4
+    ],
+    "area": 1240192,
+    "aliases": [
+      "Mali",
+      "Republic of Mali",
+      "République du Mali"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BFA",
+      "CIV",
+      "DZA",
+      "GIN",
+      "MRT",
+      "NER",
+      "SEN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "MLT",
+    "cca2": "mt",
+    "name": "Malta",
+    "capital": "Valletta",
+    "capitals": [
+      "Valletta"
+    ],
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "latlng": [
+      35.9375,
+      14.3754
+    ],
+    "area": 316,
+    "aliases": [
+      "Malta",
+      "Republic of Malta",
+      "Repubblika ta' Malta"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "MHL",
+    "cca2": "mh",
+    "name": "Marshall Islands",
+    "capital": "Majuro",
+    "capitals": [
+      "Majuro"
+    ],
+    "continent": "Oceania",
+    "subregion": "Micronesia",
+    "latlng": [
+      7.1315,
+      171.1845
+    ],
+    "area": 181,
+    "aliases": [
+      "Marshall Islands",
+      "Republic of the Marshall Islands",
+      "Marshalls",
+      "Aolepān Aorōkin M̧ajeļ"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "MRT",
+    "cca2": "mr",
+    "name": "Mauritania",
+    "capital": "Nouakchott",
+    "capitals": [
+      "Nouakchott"
+    ],
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "latlng": [
+      20,
+      -12
+    ],
+    "area": 1030700,
+    "aliases": [
+      "Mauritania",
+      "Islamic Republic of Mauritania"
+    ],
+    "needsDot": false,
+    "borders": [
+      "DZA",
+      "MLI",
+      "SEN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "MUS",
+    "cca2": "mu",
+    "name": "Mauritius",
+    "capital": "Port Louis",
+    "capitals": [
+      "Port Louis"
+    ],
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "latlng": [
+      -20.3484,
+      57.5522
+    ],
+    "area": 2040,
+    "aliases": [
+      "Mauritius",
+      "Republic of Mauritius",
+      "République de Maurice"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "MEX",
+    "cca2": "mx",
+    "name": "Mexico",
+    "capital": "Mexico City",
+    "capitals": [
+      "Mexico City"
+    ],
+    "continent": "North America",
+    "subregion": "North America",
+    "latlng": [
+      23,
+      -102
+    ],
+    "area": 1964375,
+    "aliases": [
+      "Mexico",
+      "United Mexican States",
+      "Mexicanos",
+      "Estados Unidos Mexicanos"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BLZ",
+      "GTM",
+      "USA"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "FSM",
+    "cca2": "fm",
+    "name": "Micronesia",
+    "capital": "Palikir",
+    "capitals": [
+      "Palikir"
+    ],
+    "continent": "Oceania",
+    "subregion": "Micronesia",
+    "latlng": [
+      6.8874,
+      158.215
+    ],
+    "area": 702,
+    "aliases": [
+      "Micronesia",
+      "Federated States of Micronesia",
+      "Micronesia, Federated States of"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "MDA",
+    "cca2": "md",
+    "name": "Moldova",
+    "capital": "Chișinău",
+    "capitals": [
+      "Chișinău"
+    ],
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "latlng": [
+      47,
+      29
+    ],
+    "area": 33846,
+    "aliases": [
+      "Moldova",
+      "Republic of Moldova",
+      "Republica Moldova"
+    ],
+    "needsDot": false,
+    "borders": [
+      "ROU",
+      "UKR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "MCO",
+    "cca2": "mc",
+    "name": "Monaco",
+    "capital": "Monaco",
+    "capitals": [
+      "Monaco"
+    ],
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "latlng": [
+      43.7384,
+      7.4246
+    ],
+    "area": 2,
+    "aliases": [
+      "Monaco",
+      "Principality of Monaco",
+      "Principauté de Monaco"
+    ],
+    "needsDot": true,
+    "borders": [
+      "FRA"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "MNG",
+    "cca2": "mn",
+    "name": "Mongolia",
+    "capital": "Ulan Bator",
+    "capitals": [
+      "Ulan Bator"
+    ],
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "latlng": [
+      46,
+      105
+    ],
+    "area": 1564110,
+    "aliases": [
+      "Mongolia"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CHN",
+      "RUS"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "MNE",
+    "cca2": "me",
+    "name": "Montenegro",
+    "capital": "Podgorica",
+    "capitals": [
+      "Podgorica"
+    ],
+    "continent": "Europe",
+    "subregion": "Southeast Europe",
+    "latlng": [
+      42.7087,
+      19.3744
+    ],
+    "area": 13812,
+    "aliases": [
+      "Montenegro",
+      "Crna Gora"
+    ],
+    "needsDot": true,
+    "borders": [
+      "ALB",
+      "BIH",
+      "HRV",
+      "SRB",
+      "XKX"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "MAR",
+    "cca2": "ma",
+    "name": "Morocco",
+    "capital": "Rabat",
+    "capitals": [
+      "Rabat"
+    ],
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "latlng": [
+      32,
+      -5
+    ],
+    "area": 446550,
+    "aliases": [
+      "Morocco",
+      "Kingdom of Morocco",
+      "Al-Mamlakah al-Maġribiyah"
+    ],
+    "needsDot": false,
+    "borders": [
+      "DZA",
+      "ESP"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "MOZ",
+    "cca2": "mz",
+    "name": "Mozambique",
+    "capital": "Maputo",
+    "capitals": [
+      "Maputo"
+    ],
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "latlng": [
+      -18.25,
+      35
+    ],
+    "area": 801590,
+    "aliases": [
+      "Mozambique",
+      "Republic of Mozambique",
+      "República de Moçambique"
+    ],
+    "needsDot": false,
+    "borders": [
+      "MWI",
+      "SWZ",
+      "TZA",
+      "ZAF",
+      "ZMB",
+      "ZWE"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "MMR",
+    "cca2": "mm",
+    "name": "Myanmar",
+    "capital": "Naypyidaw",
+    "capitals": [
+      "Naypyidaw",
+      "Yangon"
+    ],
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "latlng": [
+      22,
+      98
+    ],
+    "area": 676578,
+    "aliases": [
+      "Myanmar",
+      "Republic of the Union of Myanmar",
+      "Burma",
+      "Pyidaunzu Thanmăda Myăma Nainngandaw"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BGD",
+      "CHN",
+      "IND",
+      "LAO",
+      "THA"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "NAM",
+    "cca2": "na",
+    "name": "Namibia",
+    "capital": "Windhoek",
+    "capitals": [
+      "Windhoek"
+    ],
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "latlng": [
+      -22,
+      17
+    ],
+    "area": 825615,
+    "aliases": [
+      "Namibia",
+      "Republic of Namibia",
+      "Namibië"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AGO",
+      "BWA",
+      "ZAF",
+      "ZMB"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "NRU",
+    "cca2": "nr",
+    "name": "Nauru",
+    "capital": "Yaren",
+    "capitals": [
+      "Yaren"
+    ],
+    "continent": "Oceania",
+    "subregion": "Micronesia",
+    "latlng": [
+      -0.5228,
+      166.9315
+    ],
+    "area": 21,
+    "aliases": [
+      "Nauru",
+      "Republic of Nauru",
+      "Naoero",
+      "Pleasant Island",
+      "Ripublik Naoero"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "NPL",
+    "cca2": "np",
+    "name": "Nepal",
+    "capital": "Kathmandu",
+    "capitals": [
+      "Kathmandu"
+    ],
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "latlng": [
+      28,
+      84
+    ],
+    "area": 147181,
+    "aliases": [
+      "Nepal",
+      "Federal Democratic Republic of Nepal",
+      "Loktāntrik Ganatantra Nepāl"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CHN",
+      "IND"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "NLD",
+    "cca2": "nl",
+    "name": "Netherlands",
+    "capital": "Amsterdam",
+    "capitals": [
+      "Amsterdam",
+      "The Hague"
+    ],
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "latlng": [
+      52.5,
+      5.75
+    ],
+    "area": 41850,
+    "aliases": [
+      "Netherlands",
+      "Kingdom of the Netherlands",
+      "Holland",
+      "The Netherlands",
+      "Nederland"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BEL",
+      "DEU"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "NZL",
+    "cca2": "nz",
+    "name": "New Zealand",
+    "capital": "Wellington",
+    "capitals": [
+      "Wellington"
+    ],
+    "continent": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "latlng": [
+      -40.9006,
+      174.886
+    ],
+    "area": 270467,
+    "aliases": [
+      "New Zealand",
+      "Aotearoa"
+    ],
+    "needsDot": false,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "NIC",
+    "cca2": "ni",
+    "name": "Nicaragua",
+    "capital": "Managua",
+    "capitals": [
+      "Managua"
+    ],
+    "continent": "North America",
+    "subregion": "Central America",
+    "latlng": [
+      13,
+      -85
+    ],
+    "area": 130373,
+    "aliases": [
+      "Nicaragua",
+      "Republic of Nicaragua",
+      "República de Nicaragua"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CRI",
+      "HND"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "NER",
+    "cca2": "ne",
+    "name": "Niger",
+    "capital": "Niamey",
+    "capitals": [
+      "Niamey"
+    ],
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "latlng": [
+      16,
+      8
+    ],
+    "area": 1267000,
+    "aliases": [
+      "Niger",
+      "Republic of Niger",
+      "Nijar"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BEN",
+      "BFA",
+      "DZA",
+      "LBY",
+      "MLI",
+      "NGA",
+      "TCD"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "NGA",
+    "cca2": "ng",
+    "name": "Nigeria",
+    "capital": "Abuja",
+    "capitals": [
+      "Abuja"
+    ],
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "latlng": [
+      10,
+      8
+    ],
+    "area": 923768,
+    "aliases": [
+      "Nigeria",
+      "Federal Republic of Nigeria",
+      "Nijeriya",
+      "Naíjíríà"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BEN",
+      "CMR",
+      "NER",
+      "TCD"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "PRK",
+    "cca2": "kp",
+    "name": "North Korea",
+    "capital": "Pyongyang",
+    "capitals": [
+      "Pyongyang"
+    ],
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "latlng": [
+      40,
+      127
+    ],
+    "area": 120538,
+    "aliases": [
+      "North Korea",
+      "Democratic People's Republic of Korea",
+      "DPRK",
+      "조선민주주의인민공화국",
+      "Chosŏn Minjujuŭi Inmin Konghwaguk"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CHN",
+      "KOR",
+      "RUS"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "MKD",
+    "cca2": "mk",
+    "name": "North Macedonia",
+    "capital": "Skopje",
+    "capitals": [
+      "Skopje"
+    ],
+    "continent": "Europe",
+    "subregion": "Southeast Europe",
+    "latlng": [
+      41.83333333,
+      22
+    ],
+    "area": 25713,
+    "aliases": [
+      "North Macedonia",
+      "Republic of North Macedonia",
+      "Macedonia",
+      "FYROM",
+      "Република Северна Македонија"
+    ],
+    "needsDot": false,
+    "borders": [
+      "ALB",
+      "BGR",
+      "GRC",
+      "SRB",
+      "XKX"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "NOR",
+    "cca2": "no",
+    "name": "Norway",
+    "capital": "Oslo",
+    "capitals": [
+      "Oslo"
+    ],
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "latlng": [
+      60.472,
+      8.4689
+    ],
+    "area": 323802,
+    "aliases": [
+      "Norway",
+      "Kingdom of Norway",
+      "Norge",
+      "Noreg",
+      "Kongeriket Norge",
+      "Kongeriket Noreg"
+    ],
+    "needsDot": false,
+    "borders": [
+      "FIN",
+      "RUS",
+      "SWE"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "OMN",
+    "cca2": "om",
+    "name": "Oman",
+    "capital": "Muscat",
+    "capitals": [
+      "Muscat"
+    ],
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "latlng": [
+      21,
+      57
+    ],
+    "area": 309500,
+    "aliases": [
+      "Oman",
+      "Sultanate of Oman",
+      "Salṭanat ʻUmān"
+    ],
+    "needsDot": false,
+    "borders": [
+      "ARE",
+      "SAU",
+      "YEM"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "PAK",
+    "cca2": "pk",
+    "name": "Pakistan",
+    "capital": "Islamabad",
+    "capitals": [
+      "Islamabad"
+    ],
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "latlng": [
+      30,
+      70
+    ],
+    "area": 881912,
+    "aliases": [
+      "Pakistan",
+      "Islamic Republic of Pakistan",
+      "Pākistān",
+      "Islāmī Jumhūriya'eh Pākistān"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AFG",
+      "CHN",
+      "IND",
+      "IRN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "PLW",
+    "cca2": "pw",
+    "name": "Palau",
+    "capital": "Ngerulmud",
+    "capitals": [
+      "Ngerulmud"
+    ],
+    "continent": "Oceania",
+    "subregion": "Micronesia",
+    "latlng": [
+      7.515,
+      134.5825
+    ],
+    "area": 459,
+    "aliases": [
+      "Palau",
+      "Republic of Palau",
+      "Beluu er a Belau"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "PSE",
+    "cca2": "ps",
+    "name": "Palestine",
+    "capital": "Ramallah",
+    "capitals": [
+      "Ramallah",
+      "East Jerusalem",
+      "Jerusalem"
+    ],
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "latlng": [
+      31.9522,
+      35.2332
+    ],
+    "area": 6220,
+    "aliases": [
+      "Palestine",
+      "State of Palestine",
+      "Palestine, State of",
+      "Dawlat Filasṭin"
+    ],
+    "needsDot": true,
+    "borders": [
+      "EGY",
+      "ISR",
+      "JOR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "PAN",
+    "cca2": "pa",
+    "name": "Panama",
+    "capital": "Panama City",
+    "capitals": [
+      "Panama City"
+    ],
+    "continent": "North America",
+    "subregion": "Central America",
+    "latlng": [
+      9,
+      -80
+    ],
+    "area": 75417,
+    "aliases": [
+      "Panama",
+      "Republic of Panama",
+      "República de Panamá"
+    ],
+    "needsDot": false,
+    "borders": [
+      "COL",
+      "CRI"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "PNG",
+    "cca2": "pg",
+    "name": "Papua New Guinea",
+    "capital": "Port Moresby",
+    "capitals": [
+      "Port Moresby"
+    ],
+    "continent": "Oceania",
+    "subregion": "Melanesia",
+    "latlng": [
+      -6,
+      147
+    ],
+    "area": 462840,
+    "aliases": [
+      "Papua New Guinea",
+      "Independent State of Papua New Guinea",
+      "PNG",
+      "Independen Stet bilong Papua Niugini"
+    ],
+    "needsDot": false,
+    "borders": [
+      "IDN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "PRY",
+    "cca2": "py",
+    "name": "Paraguay",
+    "capital": "Asunción",
+    "capitals": [
+      "Asunción"
+    ],
+    "continent": "South America",
+    "subregion": "South America",
+    "latlng": [
+      -23,
+      -58
+    ],
+    "area": 406752,
+    "aliases": [
+      "Paraguay",
+      "Republic of Paraguay",
+      "República del Paraguay",
+      "Tetã Paraguái"
+    ],
+    "needsDot": false,
+    "borders": [
+      "ARG",
+      "BOL",
+      "BRA"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "PER",
+    "cca2": "pe",
+    "name": "Peru",
+    "capital": "Lima",
+    "capitals": [
+      "Lima"
+    ],
+    "continent": "South America",
+    "subregion": "South America",
+    "latlng": [
+      -10,
+      -76
+    ],
+    "area": 1285216,
+    "aliases": [
+      "Peru",
+      "Republic of Peru",
+      "República del Perú"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BOL",
+      "BRA",
+      "CHL",
+      "COL",
+      "ECU"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "PHL",
+    "cca2": "ph",
+    "name": "Philippines",
+    "capital": "Manila",
+    "capitals": [
+      "Manila"
+    ],
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "latlng": [
+      12.8797,
+      121.774
+    ],
+    "area": 342353,
+    "aliases": [
+      "Philippines",
+      "Republic of the Philippines",
+      "The Philippines",
+      "Repúblika ng Pilipinas"
+    ],
+    "needsDot": false,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "POL",
+    "cca2": "pl",
+    "name": "Poland",
+    "capital": "Warsaw",
+    "capitals": [
+      "Warsaw"
+    ],
+    "continent": "Europe",
+    "subregion": "Central Europe",
+    "latlng": [
+      52,
+      20
+    ],
+    "area": 312679,
+    "aliases": [
+      "Poland",
+      "Republic of Poland",
+      "Rzeczpospolita Polska"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BLR",
+      "CZE",
+      "DEU",
+      "LTU",
+      "RUS",
+      "SVK",
+      "UKR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "PRT",
+    "cca2": "pt",
+    "name": "Portugal",
+    "capital": "Lisbon",
+    "capitals": [
+      "Lisbon"
+    ],
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "latlng": [
+      39.5,
+      -8
+    ],
+    "area": 92090,
+    "aliases": [
+      "Portugal",
+      "Portuguese Republic",
+      "Portuguesa",
+      "República Portuguesa"
+    ],
+    "needsDot": false,
+    "borders": [
+      "ESP"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "QAT",
+    "cca2": "qa",
+    "name": "Qatar",
+    "capital": "Doha",
+    "capitals": [
+      "Doha"
+    ],
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "latlng": [
+      25.3548,
+      51.1839
+    ],
+    "area": 11586,
+    "aliases": [
+      "Qatar",
+      "State of Qatar",
+      "Dawlat Qaṭar"
+    ],
+    "needsDot": true,
+    "borders": [
+      "SAU"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "COG",
+    "cca2": "cg",
+    "name": "Republic of the Congo",
+    "capital": "Brazzaville",
+    "capitals": [
+      "Brazzaville"
+    ],
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "latlng": [
+      -1,
+      15
+    ],
+    "area": 342000,
+    "aliases": [
+      "Republic of the Congo",
+      "Congo",
+      "Congo-Brazzaville",
+      "Republic of Congo"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AGO",
+      "CAF",
+      "CMR",
+      "COD",
+      "GAB"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "ROU",
+    "cca2": "ro",
+    "name": "Romania",
+    "capital": "Bucharest",
+    "capitals": [
+      "Bucharest"
+    ],
+    "continent": "Europe",
+    "subregion": "Southeast Europe",
+    "latlng": [
+      46,
+      25
+    ],
+    "area": 238391,
+    "aliases": [
+      "Romania",
+      "Rumania",
+      "Roumania",
+      "România"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BGR",
+      "HUN",
+      "MDA",
+      "SRB",
+      "UKR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "RUS",
+    "cca2": "ru",
+    "name": "Russia",
+    "capital": "Moscow",
+    "capitals": [
+      "Moscow"
+    ],
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "latlng": [
+      61.524,
+      105.3188
+    ],
+    "area": 17098242,
+    "aliases": [
+      "Russia",
+      "Russian Federation",
+      "Российская Федерация"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AZE",
+      "BLR",
+      "CHN",
+      "EST",
+      "FIN",
+      "GEO",
+      "KAZ",
+      "LTU",
+      "LVA",
+      "MNG",
+      "NOR",
+      "POL",
+      "PRK",
+      "UKR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "RWA",
+    "cca2": "rw",
+    "name": "Rwanda",
+    "capital": "Kigali",
+    "capitals": [
+      "Kigali"
+    ],
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "latlng": [
+      -1.9403,
+      29.8739
+    ],
+    "area": 26338,
+    "aliases": [
+      "Rwanda",
+      "Republic of Rwanda",
+      "Repubulika y'u Rwanda",
+      "République du Rwanda"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BDI",
+      "COD",
+      "TZA",
+      "UGA"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "KNA",
+    "cca2": "kn",
+    "name": "Saint Kitts and Nevis",
+    "capital": "Basseterre",
+    "capitals": [
+      "Basseterre"
+    ],
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "latlng": [
+      17.3578,
+      -62.783
+    ],
+    "area": 261,
+    "aliases": [
+      "Saint Kitts and Nevis",
+      "Federation of Saint Christopher and Nevis",
+      "St Kitts",
+      "St. Kitts and Nevis",
+      "Saint Kitts"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "LCA",
+    "cca2": "lc",
+    "name": "Saint Lucia",
+    "capital": "Castries",
+    "capitals": [
+      "Castries"
+    ],
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "latlng": [
+      13.9094,
+      -60.9789
+    ],
+    "area": 616,
+    "aliases": [
+      "Saint Lucia",
+      "St Lucia",
+      "St. Lucia"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "VCT",
+    "cca2": "vc",
+    "name": "Saint Vincent and the Grenadines",
+    "capital": "Kingstown",
+    "capitals": [
+      "Kingstown"
+    ],
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "latlng": [
+      13.2528,
+      -61.1971
+    ],
+    "area": 389,
+    "aliases": [
+      "Saint Vincent and the Grenadines",
+      "St Vincent",
+      "St. Vincent and the Grenadines",
+      "Saint Vincent"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "WSM",
+    "cca2": "ws",
+    "name": "Samoa",
+    "capital": "Apia",
+    "capitals": [
+      "Apia"
+    ],
+    "continent": "Oceania",
+    "subregion": "Polynesia",
+    "latlng": [
+      -13.759,
+      -172.1046
+    ],
+    "area": 2842,
+    "aliases": [
+      "Samoa",
+      "Independent State of Samoa",
+      "Malo Saʻoloto Tutoʻatasi o Sāmoa"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "SMR",
+    "cca2": "sm",
+    "name": "San Marino",
+    "capital": "City of San Marino",
+    "capitals": [
+      "City of San Marino"
+    ],
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "latlng": [
+      43.9424,
+      12.4578
+    ],
+    "area": 61,
+    "aliases": [
+      "San Marino",
+      "Most Serene Republic of San Marino",
+      "Repubblica di San Marino"
+    ],
+    "needsDot": true,
+    "borders": [
+      "ITA"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "STP",
+    "cca2": "st",
+    "name": "São Tomé and Príncipe",
+    "capital": "São Tomé",
+    "capitals": [
+      "São Tomé"
+    ],
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "latlng": [
+      0.1864,
+      6.6131
+    ],
+    "area": 964,
+    "aliases": [
+      "São Tomé and Príncipe",
+      "Democratic Republic of São Tomé and Príncipe",
+      "Sao Tome and Principe",
+      "Sao Tome"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "SAU",
+    "cca2": "sa",
+    "name": "Saudi Arabia",
+    "capital": "Riyadh",
+    "capitals": [
+      "Riyadh"
+    ],
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "latlng": [
+      25,
+      45
+    ],
+    "area": 2149690,
+    "aliases": [
+      "Saudi Arabia",
+      "Kingdom of Saudi Arabia",
+      "Saudi",
+      "Al-Mamlakah al-‘Arabiyyah as-Su‘ūdiyyah"
+    ],
+    "needsDot": false,
+    "borders": [
+      "ARE",
+      "IRQ",
+      "JOR",
+      "KWT",
+      "OMN",
+      "QAT",
+      "YEM"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "SEN",
+    "cca2": "sn",
+    "name": "Senegal",
+    "capital": "Dakar",
+    "capitals": [
+      "Dakar"
+    ],
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "latlng": [
+      14,
+      -14
+    ],
+    "area": 196722,
+    "aliases": [
+      "Senegal",
+      "Republic of Senegal",
+      "République du Sénégal"
+    ],
+    "needsDot": false,
+    "borders": [
+      "GIN",
+      "GMB",
+      "GNB",
+      "MLI",
+      "MRT"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "SRB",
+    "cca2": "rs",
+    "name": "Serbia",
+    "capital": "Belgrade",
+    "capitals": [
+      "Belgrade"
+    ],
+    "continent": "Europe",
+    "subregion": "Southeast Europe",
+    "latlng": [
+      44,
+      21
+    ],
+    "area": 88361,
+    "aliases": [
+      "Serbia",
+      "Republic of Serbia",
+      "Srbija",
+      "Republika Srbija",
+      "Србија",
+      "Република Србија"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BGR",
+      "BIH",
+      "HRV",
+      "HUN",
+      "MKD",
+      "MNE",
+      "ROU",
+      "XKX"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "SYC",
+    "cca2": "sc",
+    "name": "Seychelles",
+    "capital": "Victoria",
+    "capitals": [
+      "Victoria"
+    ],
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "latlng": [
+      -4.6796,
+      55.492
+    ],
+    "area": 452,
+    "aliases": [
+      "Seychelles",
+      "Republic of Seychelles",
+      "Repiblik Sesel",
+      "République des Seychelles"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "SLE",
+    "cca2": "sl",
+    "name": "Sierra Leone",
+    "capital": "Freetown",
+    "capitals": [
+      "Freetown"
+    ],
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "latlng": [
+      8.5,
+      -11.5
+    ],
+    "area": 71740,
+    "aliases": [
+      "Sierra Leone",
+      "Republic of Sierra Leone"
+    ],
+    "needsDot": false,
+    "borders": [
+      "GIN",
+      "LBR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "SGP",
+    "cca2": "sg",
+    "name": "Singapore",
+    "capital": "Singapore",
+    "capitals": [
+      "Singapore"
+    ],
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "latlng": [
+      1.3521,
+      103.8198
+    ],
+    "area": 710,
+    "aliases": [
+      "Singapore",
+      "Republic of Singapore",
+      "Singapura",
+      "Republik Singapura",
+      "新加坡共和国"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "SVK",
+    "cca2": "sk",
+    "name": "Slovakia",
+    "capital": "Bratislava",
+    "capitals": [
+      "Bratislava"
+    ],
+    "continent": "Europe",
+    "subregion": "Central Europe",
+    "latlng": [
+      48.66666666,
+      19.5
+    ],
+    "area": 49037,
+    "aliases": [
+      "Slovakia",
+      "Slovak Republic",
+      "Slovenská republika"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AUT",
+      "CZE",
+      "HUN",
+      "POL",
+      "UKR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "SVN",
+    "cca2": "si",
+    "name": "Slovenia",
+    "capital": "Ljubljana",
+    "capitals": [
+      "Ljubljana"
+    ],
+    "continent": "Europe",
+    "subregion": "Central Europe",
+    "latlng": [
+      46.11666666,
+      14.81666666
+    ],
+    "area": 20273,
+    "aliases": [
+      "Slovenia",
+      "Republic of Slovenia",
+      "Republika Slovenija"
+    ],
+    "needsDot": true,
+    "borders": [
+      "AUT",
+      "HRV",
+      "HUN",
+      "ITA"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "SLB",
+    "cca2": "sb",
+    "name": "Solomon Islands",
+    "capital": "Honiara",
+    "capitals": [
+      "Honiara"
+    ],
+    "continent": "Oceania",
+    "subregion": "Melanesia",
+    "latlng": [
+      -8,
+      159
+    ],
+    "area": 28896,
+    "aliases": [
+      "Solomon Islands",
+      "Solomons"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "SOM",
+    "cca2": "so",
+    "name": "Somalia",
+    "capital": "Mogadishu",
+    "capitals": [
+      "Mogadishu"
+    ],
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "latlng": [
+      10,
+      49
+    ],
+    "area": 637657,
+    "aliases": [
+      "Somalia",
+      "Federal Republic of Somalia",
+      "aṣ-Ṣūmāl",
+      "Jamhuuriyadda Federaalka Soomaaliya",
+      "Jumhūriyyat aṣ-Ṣūmāl al-Fiderāliyya"
+    ],
+    "needsDot": false,
+    "borders": [
+      "DJI",
+      "ETH",
+      "KEN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "ZAF",
+    "cca2": "za",
+    "name": "South Africa",
+    "capital": "Pretoria",
+    "capitals": [
+      "Pretoria",
+      "Cape Town",
+      "Bloemfontein"
+    ],
+    "continent": "Africa",
+    "subregion": "Southern Africa",
+    "latlng": [
+      -29,
+      24
+    ],
+    "area": 1221037,
+    "aliases": [
+      "South Africa",
+      "Republic of South Africa",
+      "Suid-Afrika"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BWA",
+      "LSO",
+      "MOZ",
+      "NAM",
+      "SWZ",
+      "ZWE"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "KOR",
+    "cca2": "kr",
+    "name": "South Korea",
+    "capital": "Seoul",
+    "capitals": [
+      "Seoul"
+    ],
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "latlng": [
+      37,
+      127.5
+    ],
+    "area": 100210,
+    "aliases": [
+      "South Korea",
+      "Republic of Korea",
+      "ROK"
+    ],
+    "needsDot": false,
+    "borders": [
+      "PRK"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "SSD",
+    "cca2": "ss",
+    "name": "South Sudan",
+    "capital": "Juba",
+    "capitals": [
+      "Juba"
+    ],
+    "continent": "Africa",
+    "subregion": "Middle Africa",
+    "latlng": [
+      7,
+      30
+    ],
+    "area": 619745,
+    "aliases": [
+      "South Sudan",
+      "Republic of South Sudan"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CAF",
+      "COD",
+      "ETH",
+      "KEN",
+      "SDN",
+      "UGA"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "ESP",
+    "cca2": "es",
+    "name": "Spain",
+    "capital": "Madrid",
+    "capitals": [
+      "Madrid"
+    ],
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "latlng": [
+      40,
+      -4
+    ],
+    "area": 505992,
+    "aliases": [
+      "Spain",
+      "Kingdom of Spain",
+      "Reino de España"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AND",
+      "FRA",
+      "MAR",
+      "PRT"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "LKA",
+    "cca2": "lk",
+    "name": "Sri Lanka",
+    "capital": "Sri Jayawardenepura Kotte",
+    "capitals": [
+      "Sri Jayawardenepura Kotte",
+      "Colombo"
+    ],
+    "continent": "Asia",
+    "subregion": "Southern Asia",
+    "latlng": [
+      7,
+      81
+    ],
+    "area": 65610,
+    "aliases": [
+      "Sri Lanka",
+      "Democratic Socialist Republic of Sri Lanka",
+      "ilaṅkai"
+    ],
+    "needsDot": false,
+    "borders": [
+      "IND"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "SDN",
+    "cca2": "sd",
+    "name": "Sudan",
+    "capital": "Khartoum",
+    "capitals": [
+      "Khartoum"
+    ],
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "latlng": [
+      15,
+      30
+    ],
+    "area": 1886068,
+    "aliases": [
+      "Sudan",
+      "Republic of the Sudan",
+      "Jumhūrīyat as-Sūdān"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CAF",
+      "EGY",
+      "ERI",
+      "ETH",
+      "LBY",
+      "SSD",
+      "TCD"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "SUR",
+    "cca2": "sr",
+    "name": "Suriname",
+    "capital": "Paramaribo",
+    "capitals": [
+      "Paramaribo"
+    ],
+    "continent": "South America",
+    "subregion": "South America",
+    "latlng": [
+      4,
+      -56
+    ],
+    "area": 163820,
+    "aliases": [
+      "Suriname",
+      "Republic of Suriname",
+      "Sarnam",
+      "Sranangron",
+      "Republiek Suriname"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BRA",
+      "GUY"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "SWE",
+    "cca2": "se",
+    "name": "Sweden",
+    "capital": "Stockholm",
+    "capitals": [
+      "Stockholm"
+    ],
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "latlng": [
+      62,
+      15
+    ],
+    "area": 450295,
+    "aliases": [
+      "Sweden",
+      "Kingdom of Sweden",
+      "Konungariket Sverige"
+    ],
+    "needsDot": false,
+    "borders": [
+      "FIN",
+      "NOR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "CHE",
+    "cca2": "ch",
+    "name": "Switzerland",
+    "capital": "Bern",
+    "capitals": [
+      "Bern"
+    ],
+    "continent": "Europe",
+    "subregion": "Western Europe",
+    "latlng": [
+      47,
+      8
+    ],
+    "area": 41284,
+    "aliases": [
+      "Switzerland",
+      "Swiss Confederation",
+      "Schweiz",
+      "Suisse",
+      "Svizzera",
+      "Svizra"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AUT",
+      "DEU",
+      "FRA",
+      "ITA",
+      "LIE"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "SYR",
+    "cca2": "sy",
+    "name": "Syria",
+    "capital": "Damascus",
+    "capitals": [
+      "Damascus"
+    ],
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "latlng": [
+      35,
+      38
+    ],
+    "area": 185180,
+    "aliases": [
+      "Syria",
+      "Syrian Arab Republic",
+      "Al-Jumhūrīyah Al-ʻArabīyah As-Sūrīyah"
+    ],
+    "needsDot": false,
+    "borders": [
+      "IRQ",
+      "ISR",
+      "JOR",
+      "LBN",
+      "TUR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "TWN",
+    "cca2": "tw",
+    "name": "Taiwan",
+    "capital": "Taipei",
+    "capitals": [
+      "Taipei"
+    ],
+    "continent": "Asia",
+    "subregion": "Eastern Asia",
+    "latlng": [
+      23.5,
+      121
+    ],
+    "area": 36193,
+    "aliases": [
+      "Taiwan",
+      "Republic of China (Taiwan)",
+      "Republic of China",
+      "ROC",
+      "Táiwān",
+      "中華民國",
+      "Zhōnghuá Mínguó",
+      "Chinese Taipei"
+    ],
+    "needsDot": false,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "TJK",
+    "cca2": "tj",
+    "name": "Tajikistan",
+    "capital": "Dushanbe",
+    "capitals": [
+      "Dushanbe"
+    ],
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "latlng": [
+      39,
+      71
+    ],
+    "area": 143100,
+    "aliases": [
+      "Tajikistan",
+      "Republic of Tajikistan",
+      "Toçikiston",
+      "Ҷумҳурии Тоҷикистон",
+      "Çumhuriyi Toçikiston"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AFG",
+      "CHN",
+      "KGZ",
+      "UZB"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "TZA",
+    "cca2": "tz",
+    "name": "Tanzania",
+    "capital": "Dodoma",
+    "capitals": [
+      "Dodoma",
+      "Dar es Salaam"
+    ],
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "latlng": [
+      -6,
+      35
+    ],
+    "area": 945087,
+    "aliases": [
+      "Tanzania",
+      "United Republic of Tanzania",
+      "Jamhuri ya Muungano wa Tanzania"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BDI",
+      "COD",
+      "KEN",
+      "MOZ",
+      "MWI",
+      "RWA",
+      "UGA",
+      "ZMB"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "THA",
+    "cca2": "th",
+    "name": "Thailand",
+    "capital": "Bangkok",
+    "capitals": [
+      "Bangkok"
+    ],
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "latlng": [
+      15,
+      100
+    ],
+    "area": 513120,
+    "aliases": [
+      "Thailand",
+      "Kingdom of Thailand",
+      "Prathet",
+      "Thai",
+      "ราชอาณาจักรไทย",
+      "Ratcha Anachak Thai"
+    ],
+    "needsDot": false,
+    "borders": [
+      "KHM",
+      "LAO",
+      "MMR",
+      "MYS"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "TLS",
+    "cca2": "tl",
+    "name": "Timor-Leste",
+    "capital": "Dili",
+    "capitals": [
+      "Dili"
+    ],
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "latlng": [
+      -8.8742,
+      125.7275
+    ],
+    "area": 14874,
+    "aliases": [
+      "Timor-Leste",
+      "Democratic Republic of Timor-Leste",
+      "East Timor",
+      "Timor",
+      "República Democrática de Timor-Leste",
+      "Repúblika Demokrátika Timór-Leste",
+      "Timór Lorosa'e",
+      "Timor Lorosae"
+    ],
+    "needsDot": true,
+    "borders": [
+      "IDN"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "TGO",
+    "cca2": "tg",
+    "name": "Togo",
+    "capital": "Lomé",
+    "capitals": [
+      "Lomé"
+    ],
+    "continent": "Africa",
+    "subregion": "Western Africa",
+    "latlng": [
+      8,
+      1.16666666
+    ],
+    "area": 56785,
+    "aliases": [
+      "Togo",
+      "Togolese Republic",
+      "Togolese",
+      "République Togolaise"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BEN",
+      "BFA",
+      "GHA"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "TON",
+    "cca2": "to",
+    "name": "Tonga",
+    "capital": "Nuku'alofa",
+    "capitals": [
+      "Nuku'alofa"
+    ],
+    "continent": "Oceania",
+    "subregion": "Polynesia",
+    "latlng": [
+      -21.179,
+      -175.1982
+    ],
+    "area": 747,
+    "aliases": [
+      "Tonga",
+      "Kingdom of Tonga"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "TTO",
+    "cca2": "tt",
+    "name": "Trinidad and Tobago",
+    "capital": "Port of Spain",
+    "capitals": [
+      "Port of Spain"
+    ],
+    "continent": "North America",
+    "subregion": "Caribbean",
+    "latlng": [
+      10.6918,
+      -61.2225
+    ],
+    "area": 5130,
+    "aliases": [
+      "Trinidad and Tobago",
+      "Republic of Trinidad and Tobago",
+      "Trinidad",
+      "Trinidad & Tobago"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "TUN",
+    "cca2": "tn",
+    "name": "Tunisia",
+    "capital": "Tunis",
+    "capitals": [
+      "Tunis"
+    ],
+    "continent": "Africa",
+    "subregion": "Northern Africa",
+    "latlng": [
+      34,
+      9
+    ],
+    "area": 163610,
+    "aliases": [
+      "Tunisia",
+      "Tunisian Republic",
+      "al-Jumhūriyyah at-Tūnisiyyah"
+    ],
+    "needsDot": false,
+    "borders": [
+      "DZA",
+      "LBY"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "TUR",
+    "cca2": "tr",
+    "name": "Turkey",
+    "capital": "Ankara",
+    "capitals": [
+      "Ankara"
+    ],
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "latlng": [
+      39,
+      35
+    ],
+    "area": 783562,
+    "aliases": [
+      "Turkey",
+      "Türkiye",
+      "Republic of Türkiye",
+      "Turkiye",
+      "Türkiye Cumhuriyeti"
+    ],
+    "needsDot": false,
+    "borders": [
+      "ARM",
+      "AZE",
+      "BGR",
+      "GEO",
+      "GRC",
+      "IRN",
+      "IRQ",
+      "SYR"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "TKM",
+    "cca2": "tm",
+    "name": "Turkmenistan",
+    "capital": "Ashgabat",
+    "capitals": [
+      "Ashgabat"
+    ],
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "latlng": [
+      40,
+      60
+    ],
+    "area": 488100,
+    "aliases": [
+      "Turkmenistan"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AFG",
+      "IRN",
+      "KAZ",
+      "UZB"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "TUV",
+    "cca2": "tv",
+    "name": "Tuvalu",
+    "capital": "Funafuti",
+    "capitals": [
+      "Funafuti"
+    ],
+    "continent": "Oceania",
+    "subregion": "Polynesia",
+    "latlng": [
+      -7.1095,
+      177.6493
+    ],
+    "area": 26,
+    "aliases": [
+      "Tuvalu"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": false
+  },
+  {
+    "id": "UGA",
+    "cca2": "ug",
+    "name": "Uganda",
+    "capital": "Kampala",
+    "capitals": [
+      "Kampala"
+    ],
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "latlng": [
+      1,
+      32
+    ],
+    "area": 241550,
+    "aliases": [
+      "Uganda",
+      "Republic of Uganda",
+      "Jamhuri ya Uganda"
+    ],
+    "needsDot": false,
+    "borders": [
+      "COD",
+      "KEN",
+      "RWA",
+      "SSD",
+      "TZA"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "UKR",
+    "cca2": "ua",
+    "name": "Ukraine",
+    "capital": "Kyiv",
+    "capitals": [
+      "Kyiv"
+    ],
+    "continent": "Europe",
+    "subregion": "Eastern Europe",
+    "latlng": [
+      49,
+      32
+    ],
+    "area": 603500,
+    "aliases": [
+      "Ukraine",
+      "Ukrayina"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BLR",
+      "HUN",
+      "MDA",
+      "POL",
+      "ROU",
+      "RUS",
+      "SVK"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "ARE",
+    "cca2": "ae",
+    "name": "United Arab Emirates",
+    "capital": "Abu Dhabi",
+    "capitals": [
+      "Abu Dhabi"
+    ],
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "latlng": [
+      24,
+      54
+    ],
+    "area": 83600,
+    "aliases": [
+      "United Arab Emirates",
+      "UAE",
+      "Emirates"
+    ],
+    "needsDot": false,
+    "borders": [
+      "OMN",
+      "SAU"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "GBR",
+    "cca2": "gb",
+    "name": "United Kingdom",
+    "capital": "London",
+    "capitals": [
+      "London"
+    ],
+    "continent": "Europe",
+    "subregion": "Northern Europe",
+    "latlng": [
+      54,
+      -2
+    ],
+    "area": 242900,
+    "aliases": [
+      "United Kingdom",
+      "United Kingdom of Great Britain and Northern Ireland",
+      "UK",
+      "U.K.",
+      "Britain",
+      "Great Britain",
+      "England"
+    ],
+    "needsDot": false,
+    "borders": [
+      "IRL"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "USA",
+    "cca2": "us",
+    "name": "United States",
+    "capital": "Washington, D.C.",
+    "capitals": [
+      "Washington, D.C."
+    ],
+    "continent": "North America",
+    "subregion": "North America",
+    "latlng": [
+      39.8283,
+      -98.5795
+    ],
+    "area": 9372610,
+    "aliases": [
+      "United States",
+      "United States of America",
+      "US",
+      "U.S.",
+      "U.S.A.",
+      "America"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CAN",
+      "MEX"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "URY",
+    "cca2": "uy",
+    "name": "Uruguay",
+    "capital": "Montevideo",
+    "capitals": [
+      "Montevideo"
+    ],
+    "continent": "South America",
+    "subregion": "South America",
+    "latlng": [
+      -33,
+      -56
+    ],
+    "area": 181034,
+    "aliases": [
+      "Uruguay",
+      "Oriental Republic of Uruguay",
+      "República Oriental del Uruguay"
+    ],
+    "needsDot": false,
+    "borders": [
+      "ARG",
+      "BRA"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "UZB",
+    "cca2": "uz",
+    "name": "Uzbekistan",
+    "capital": "Tashkent",
+    "capitals": [
+      "Tashkent"
+    ],
+    "continent": "Asia",
+    "subregion": "Central Asia",
+    "latlng": [
+      41,
+      64
+    ],
+    "area": 447400,
+    "aliases": [
+      "Uzbekistan",
+      "Republic of Uzbekistan",
+      "O‘zbekiston Respublikasi",
+      "Ўзбекистон Республикаси"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AFG",
+      "KAZ",
+      "KGZ",
+      "TJK",
+      "TKM"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "VUT",
+    "cca2": "vu",
+    "name": "Vanuatu",
+    "capital": "Port Vila",
+    "capitals": [
+      "Port Vila"
+    ],
+    "continent": "Oceania",
+    "subregion": "Melanesia",
+    "latlng": [
+      -15.3767,
+      166.9592
+    ],
+    "area": 12189,
+    "aliases": [
+      "Vanuatu",
+      "Republic of Vanuatu",
+      "Ripablik blong Vanuatu",
+      "République de Vanuatu"
+    ],
+    "needsDot": true,
+    "borders": [],
+    "hasPolygon": true
+  },
+  {
+    "id": "VAT",
+    "cca2": "va",
+    "name": "Vatican City",
+    "capital": "Vatican City",
+    "capitals": [
+      "Vatican City"
+    ],
+    "continent": "Europe",
+    "subregion": "Southern Europe",
+    "latlng": [
+      41.9029,
+      12.4534
+    ],
+    "area": 0,
+    "aliases": [
+      "Vatican City",
+      "Vatican City State",
+      "Vatican",
+      "Holy See",
+      "Holy See (Vatican City State)",
+      "Stato della Città del Vaticano"
+    ],
+    "needsDot": true,
+    "borders": [
+      "ITA"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "VEN",
+    "cca2": "ve",
+    "name": "Venezuela",
+    "capital": "Caracas",
+    "capitals": [
+      "Caracas"
+    ],
+    "continent": "South America",
+    "subregion": "South America",
+    "latlng": [
+      8,
+      -66
+    ],
+    "area": 916445,
+    "aliases": [
+      "Venezuela",
+      "Bolivarian Republic of Venezuela",
+      "República Bolivariana de Venezuela"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BRA",
+      "COL",
+      "GUY"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "VNM",
+    "cca2": "vn",
+    "name": "Vietnam",
+    "capital": "Hanoi",
+    "capitals": [
+      "Hanoi"
+    ],
+    "continent": "Asia",
+    "subregion": "South-Eastern Asia",
+    "latlng": [
+      16.16666666,
+      107.83333333
+    ],
+    "area": 331212,
+    "aliases": [
+      "Vietnam",
+      "Socialist Republic of Vietnam",
+      "Viet Nam",
+      "Cộng hòa Xã hội chủ nghĩa Việt Nam"
+    ],
+    "needsDot": false,
+    "borders": [
+      "CHN",
+      "KHM",
+      "LAO"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "YEM",
+    "cca2": "ye",
+    "name": "Yemen",
+    "capital": "Sana'a",
+    "capitals": [
+      "Sana'a"
+    ],
+    "continent": "Asia",
+    "subregion": "Western Asia",
+    "latlng": [
+      15,
+      48
+    ],
+    "area": 527968,
+    "aliases": [
+      "Yemen",
+      "Republic of Yemen",
+      "Yemeni Republic",
+      "al-Jumhūriyyah al-Yamaniyyah"
+    ],
+    "needsDot": false,
+    "borders": [
+      "OMN",
+      "SAU"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "ZMB",
+    "cca2": "zm",
+    "name": "Zambia",
+    "capital": "Lusaka",
+    "capitals": [
+      "Lusaka"
+    ],
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "latlng": [
+      -15,
+      30
+    ],
+    "area": 752612,
+    "aliases": [
+      "Zambia",
+      "Republic of Zambia"
+    ],
+    "needsDot": false,
+    "borders": [
+      "AGO",
+      "BWA",
+      "COD",
+      "MOZ",
+      "MWI",
+      "NAM",
+      "TZA",
+      "ZWE"
+    ],
+    "hasPolygon": true
+  },
+  {
+    "id": "ZWE",
+    "cca2": "zw",
+    "name": "Zimbabwe",
+    "capital": "Harare",
+    "capitals": [
+      "Harare"
+    ],
+    "continent": "Africa",
+    "subregion": "Eastern Africa",
+    "latlng": [
+      -20,
+      30
+    ],
+    "area": 390757,
+    "aliases": [
+      "Zimbabwe",
+      "Republic of Zimbabwe"
+    ],
+    "needsDot": false,
+    "borders": [
+      "BWA",
+      "MOZ",
+      "ZAF",
+      "ZMB"
+    ],
+    "hasPolygon": true
+  }
+]
