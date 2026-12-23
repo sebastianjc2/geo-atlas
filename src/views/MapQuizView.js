@@ -263,10 +263,10 @@ export function mountMapQuizView(container, { navigate, params = {} }) {
           accEl.textContent = `${Math.round((correctClicks / totalClicks) * 100)}%`;
 
           if (strikes >= 2) {
+            activeMap.setFeatureState(target.id, 'hint');
             activeMap.setBeacon(target.id);
-            activeMap.focusOn(target.id, mapContinent === 'World' ? 3.0 : 2.2);
             toastEl.className = 'map-toast err';
-            toastEl.textContent = `That's ${clickedName}. Beacon pulsing on ${target.name}!`;
+            toastEl.textContent = `That's ${clickedName}. Look for the pulsing beacon on ${target.name}!`;
           } else {
             toastEl.className = 'map-toast err';
             toastEl.textContent = `That's ${clickedName} — try again!`;
@@ -279,10 +279,10 @@ export function mountMapQuizView(container, { navigate, params = {} }) {
       if (idx >= queue.length) return;
       const target = queue[idx];
       strikes = Math.max(strikes, 2);
+      activeMap.setFeatureState(target.id, 'hint');
       activeMap.setBeacon(target.id);
-      activeMap.focusOn(target.id, mapContinent === 'World' ? 3.2 : 2.4);
       toastEl.className = 'map-toast info';
-      toastEl.textContent = `Hint: Look inside the pulsing beacon for ${target.name}`;
+      toastEl.textContent = `Hint: Look for the pulsing beacon on ${target.name}`;
     });
 
     timerId = setInterval(() => {

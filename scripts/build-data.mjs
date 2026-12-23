@@ -796,5 +796,121 @@ for (const cfg of REGION_CONFIGS) {
   );
 }
 
+// ---------------------------------------------------------------------------
+// 3. Build Puerto Rico (78 Municipalities) from US Census us-atlas counties-10m
+// ---------------------------------------------------------------------------
+{
+  const prFlagSrc = path.join(ROOT, 'node_modules/flag-icons/flags/4x3/pr.svg');
+  const prFlagDst = path.join(PUBLIC_FLAGS, 'pr.svg');
+  if (fs.existsSync(prFlagSrc)) fs.copyFileSync(prFlagSrc, prFlagDst);
+
+  const usCounties = JSON.parse(
+    fs.readFileSync(path.join(ROOT, 'node_modules/us-atlas/counties-10m.json'), 'utf8')
+  );
+  const prGeoms = usCounties.objects.counties.geometries.filter((g) =>
+    String(g.id).startsWith('72')
+  );
+  const prFcRaw = topojsonClient.feature(usCounties, {
+    type: 'GeometryCollection',
+    geometries: prGeoms,
+  });
+
+  const PR_MAJOR_CITIES = new Set([
+    'San Juan',
+    'Bayamón',
+    'Carolina',
+    'Ponce',
+    'Caguas',
+    'Guaynabo',
+    'Mayagüez',
+    'Trujillo Alto',
+    'Arecibo',
+    'Fajardo',
+    'Guayama',
+    'Humacao',
+    'Aguadilla',
+    'Vega Baja',
+    'Manatí',
+    'Cayey',
+    'Cabo Rojo',
+    'Rincón',
+    'Vieques',
+    'Culebra',
+  ]);
+
+  const PR_SMALL_DOTS = new Set([
+    'Cataño',
+    'Hormigueros',
+    'Culebra',
+    'Rincón',
+    'San Juan',
+    'Florida',
+    'Arroyo',
+    'Maunabo',
+    'Trujillo Alto',
+    'Guaynabo',
+    'Toa Baja',
+    'Barceloneta',
+    'Dorado',
+    'Quebradillas',
+    'Ceiba',
+    'Vieques',
+  ]);
+
+  const prFeatures = prFcRaw.features.map((f) => {
+    const name = f.properties.name;
+    const id = `PR-${f.id}`;
+    const center = computeFeatureCenter(f.geometry);
+    const aliases = [name, stripDiacritics(name)];
+    if (name === 'San Juan') aliases.push('SJ', 'Old San Juan');
+    if (name === 'Mayagüez') aliases.push('Mayaguez');
+    return {
+      type: 'Feature',
+      id,
+      properties: {
+        id,
+        name,
+        type: 'Municipality',
+        major: PR_MAJOR_CITIES.has(name),
+        aliases: [...new Set(aliases)],
+        needsDot: PR_SMALL_DOTS.has(name),
+        center,
+      },
+      geometry: f.geometry,
+    };
+  });
+
+  prFeatures.sort((a, b) => a.properties.name.localeCompare(b.properties.name, 'es'));
+
+  const prFc = { type: 'FeatureCollection', features: prFeatures };
+  let prTopo = topojsonServer.topology({ regions: prFc });
+  prTopo = topojsonSimplify.presimplify(prTopo);
+  prTopo = topojsonSimplify.simplify(prTopo, 0.00001);
+  prTopo = topojsonClient.quantize(prTopo, 1e4);
+
+  const prOut = path.join(PUBLIC_REGIONS, 'PRI.json');
+  const prJson = JSON.stringify(prTopo);
+  fs.writeFileSync(prOut, prJson);
+
+  // Put Puerto Rico near the top right after USA & Mexico
+  regionManifest.splice(2, 0, {
+    id: 'PRI',
+    name: 'Puerto Rico',
+    cca2: 'pr',
+    unitLabel: 'Municipalities',
+    majorLabel: 'Major Cities',
+    majorCount: PR_MAJOR_CITIES.size,
+    count: prFeatures.length,
+    projection: 'mercator',
+    rotate: null,
+    parallels: null,
+    file: './data/regions/PRI.json',
+  });
+
+  console.log(
+    `Built PRI.json: ${prFeatures.length} Municipalities (${PR_MAJOR_CITIES.size} major) (${(prJson.length / 1024).toFixed(1)} KB)`
+  );
+}
+
 fs.writeFileSync(path.join(SRC_DATA, 'regions.json'), JSON.stringify(regionManifest, null, 2));
 console.log('All geographic datasets built successfully!');

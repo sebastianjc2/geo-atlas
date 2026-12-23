@@ -328,10 +328,17 @@ export function createInteractiveMap(container, options) {
     if (!id) return;
     const pt = getPointForId(id);
     if (!pt) return;
-    const r = Math.max(4, 10 / Math.pow(currentK, 0.7));
+    const r = Math.max(4.5, 11 / Math.pow(currentK, 0.7));
     gBeacon
       .append('circle')
       .attr('class', 'beacon-ring')
+      .attr('cx', pt[0])
+      .attr('cy', pt[1])
+      .attr('r', r);
+    gBeacon
+      .append('circle')
+      .attr('class', 'beacon-ring')
+      .style('animation-delay', '0.55s')
       .attr('cx', pt[0])
       .attr('cy', pt[1])
       .attr('r', r);

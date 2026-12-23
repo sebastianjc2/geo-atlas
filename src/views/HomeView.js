@@ -25,9 +25,9 @@ const MODES = [
   },
   {
     id: 'regions',
-    title: 'States & Provinces',
-    desc: 'Pinpoint or name subdivisions for the US, Mexico, India, Canada, Brazil, Australia, China, Germany, Spain & Japan.',
-    meta: `${REGIONS.length} Countries · 277 Regions`,
+    title: 'States, Provinces & Cities',
+    desc: 'Pinpoint or name subdivisions for Puerto Rico (78 municipalities / 20 major cities), US, Mexico, India, Canada, Brazil, Australia, China, Germany, Spain & Japan.',
+    meta: `${REGIONS.length} Maps · ${REGIONS.reduce((sum, r) => sum + r.count, 0)} Regions`,
     tone: 'terracotta',
     icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>`,
   },

@@ -307,7 +307,6 @@ export function mountDailyView(container, { navigate }) {
               activeMap.setFeatureState(clickedId, 'wrong');
               activeMap.setFeatureState(c.id, 'hint');
               activeMap.setBeacon(c.id);
-              activeMap.focusOn(c.id, 2.8);
               toastEl.className = 'map-toast err';
               toastEl.textContent = `That's ${COUNTRY_BY_ID.get(clickedId)?.name || 'wrong'} — ${c.name} is pulsing!`;
             }

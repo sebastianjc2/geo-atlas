@@ -22,6 +22,19 @@
     "file": "./data/regions/MEX.json"
   },
   {
+    "id": "PRI",
+    "name": "Puerto Rico",
+    "cca2": "pr",
+    "unitLabel": "Municipalities",
+    "majorLabel": "Major Cities",
+    "majorCount": 20,
+    "count": 78,
+    "projection": "mercator",
+    "rotate": null,
+    "parallels": null,
+    "file": "./data/regions/PRI.json"
+  },
+  {
     "id": "IND",
     "name": "India",
     "cca2": "in",
