@@ -62,12 +62,10 @@ const CONTINENT_BOUNDS = {
 };
 
 function bboxToGeoFeature([[w, s], [e, n]]) {
-  // Handle antimeridian-crossing bboxes (like Oceania) via explicit multipoints
   const pts = [];
   if (w < e) {
     pts.push([w, s], [e, s], [e, n], [w, n], [(w + e) / 2, (s + n) / 2]);
   } else {
-    // Crosses 180° (e.g. 110 to -152)
     pts.push([w, s], [179.9, s], [-179.9, s], [e, s], [e, n], [-179.9, n], [179.9, n], [w, n]);
   }
   return {
@@ -78,16 +76,20 @@ function bboxToGeoFeature([[w, s], [e, n]]) {
 
 /**
  * Reusable interactive SVG cartographic map powered by d3-geo & d3-zoom.
- * Supports World/Continent maps as well as Sub-national Regional maps.
+ * Supports World/Continent maps, Sub-national Regional maps, and Pin/Physical Overlays
+ * (World Cities, Oceans/Seas, Rivers, Mountain Ranges, Deserts, Landmarks).
  */
 export function createInteractiveMap(container, options) {
   const {
     featureCollection,
     mode = 'world', // 'world' | 'region'
     continent = 'World',
+    customBbox = null,
     regionMeta = null,
-    targetIds = null, // Set<string> of interactive feature IDs (null = all sovereign/region features)
+    targetIds = null, // Set<string> of interactive feature IDs
     dots = [], // Array of { id, name, coords: [lng, lat] }
+    overlays = null, // Array of { id, name, coords: [lng, lat], line?: [...], radius?: number }
+    overlayKind = 'city', // 'city' | 'water' | 'river' | 'mountain' | 'desert' | 'landmark'
     showHoverNames = false, // boolean | (id) => string | null
     onSelect = () => {},
   } = options;
@@ -140,13 +142,14 @@ export function createInteractiveMap(container, options) {
     );
   } else {
     const cfg = CONTINENT_BOUNDS[continent] || CONTINENT_BOUNDS.World;
-    projection = d3Geo.geoNaturalEarth1().rotate(cfg.rotate);
+    const bbox = customBbox || cfg.bbox;
+    projection = d3Geo.geoNaturalEarth1().rotate(customBbox ? [0, 0] : cfg.rotate);
     projection.fitExtent(
       [
         [18, 16],
         [WIDTH - 18, HEIGHT - 16],
       ],
-      bboxToGeoFeature(cfg.bbox)
+      bboxToGeoFeature(bbox)
     );
   }
 
@@ -161,15 +164,23 @@ export function createInteractiveMap(container, options) {
   }
 
   const gFeatures = gRoot.append('g').attr('class', 'map-features');
+  const gOverlayShapes = gRoot.append('g').attr('class', 'map-overlay-shapes');
   const gDots = gRoot.append('g').attr('class', 'map-dots');
+  const gOverlayPins = gRoot.append('g').attr('class', 'map-overlay-pins');
   const gBeacon = gRoot.append('g').attr('class', 'map-beacon');
 
   const featureStates = new Map();
   const featureById = new Map();
   const pathSelectionById = new Map();
   const dotSelectionById = new Map();
+  const overlayShapeById = new Map();
+  const overlayPinById = new Map();
+  const overlayPointById = new Map();
+
+  const hasOverlays = Array.isArray(overlays) && overlays.length > 0;
 
   function isInteractive(feat) {
+    if (hasOverlays) return false; // Base polygons are quiet context when clicking pins/features
     const id = feat.id || feat.properties?.id;
     if (!id) return false;
     if (mode === 'world' && feat.properties?.sovereign === false) return false;
@@ -194,7 +205,7 @@ export function createInteractiveMap(container, options) {
     }
   }
 
-  // Render polygons
+  // Render base polygons
   gFeatures
     .selectAll('path')
     .data(featureCollection.features)
@@ -202,12 +213,13 @@ export function createInteractiveMap(container, options) {
     .attr('d', pathGen)
     .attr('class', (d) => {
       const interactive = isInteractive(d);
+      if (hasOverlays) return 'map-feature overlay-base';
       return `map-feature ${interactive ? 'interactive' : 'context'}`;
     })
     .attr('data-id', (d) => d.id || d.properties?.id || '')
     .each(function (d) {
       const id = d.id || d.properties?.id;
-      if (id) {
+      if (id && !hasOverlays) {
         featureById.set(id, d);
         pathSelectionById.set(id, d3Select.select(this));
       }
@@ -228,14 +240,16 @@ export function createInteractiveMap(container, options) {
     });
 
   // Render helper dots for microstates / small islands / tiny states
-  const validDots = dots
-    .filter((dot) => (!targetIds || targetIds.has(dot.id)) && projection(dot.coords))
-    .map((dot) => ({
-      ...dot,
-      xy: projection(dot.coords),
-    }));
+  const validDots = hasOverlays
+    ? []
+    : dots
+        .filter((dot) => (!targetIds || targetIds.has(dot.id)) && projection(dot.coords))
+        .map((dot) => ({
+          ...dot,
+          xy: projection(dot.coords),
+        }));
 
-  const BASE_DOT_R = mode === 'region' ? 5.2 : continent === 'World' ? 4.2 : 5.2;
+  const BASE_DOT_R = mode === 'region' ? 5.2 : continent === 'World' && !customBbox ? 4.2 : 5.2;
 
   gDots
     .selectAll('circle')
@@ -261,6 +275,86 @@ export function createInteractiveMap(container, options) {
       onSelect(d.id, featureById.get(d.id) || null);
     });
 
+  // Render interactive overlays (cities, oceans/seas, rivers, mountain ranges, deserts, landmarks)
+  const BASE_PIN_R = overlayKind === 'water' ? 7.2 : overlayKind === 'desert' ? 6.0 : 6.2;
+
+  if (hasOverlays) {
+    const validOverlays = overlays
+      .map((item) => {
+        const xy = projection(item.coords);
+        return xy ? { ...item, xy } : null;
+      })
+      .filter(Boolean);
+
+    for (const item of validOverlays) {
+      overlayPointById.set(item.id, item.xy);
+
+      // 1. Optional River / Mountain Polyline
+      if (Array.isArray(item.line) && item.line.length >= 2) {
+        const lineGeo = { type: 'LineString', coordinates: item.line };
+        const dStr = pathGen(lineGeo);
+        if (dStr) {
+          const grp = gOverlayShapes.append('g').attr('class', 'overlay-line-group');
+          const visibleLine = grp
+            .append('path')
+            .attr('d', dStr)
+            .attr('class', `overlay-line kind-${overlayKind}`)
+            .attr('data-id', item.id);
+          overlayShapeById.set(item.id, visibleLine);
+
+          // Wide transparent hit-target so tapping rivers/mountains on touch screens is effortless
+          grp
+            .append('path')
+            .attr('d', dStr)
+            .attr('class', 'overlay-line-hit')
+            .on('mouseenter', () => updateHoverLabel(item.id, item.name))
+            .on('mouseleave', () => hoverPill.classList.remove('visible'))
+            .on('click', (event) => {
+              event.stopPropagation();
+              if (event.defaultPrevented) return;
+              onSelect(item.id, item);
+            });
+        }
+      }
+
+      // 2. Optional Desert Halo Zone
+      if (overlayKind === 'desert' && item.radius) {
+        const halo = gOverlayShapes
+          .append('circle')
+          .attr('class', 'overlay-desert-halo')
+          .attr('cx', item.xy[0])
+          .attr('cy', item.xy[1])
+          .attr('r', item.radius)
+          .attr('data-id', item.id)
+          .on('mouseenter', () => updateHoverLabel(item.id, item.name))
+          .on('mouseleave', () => hoverPill.classList.remove('visible'))
+          .on('click', (event) => {
+            event.stopPropagation();
+            if (event.defaultPrevented) return;
+            onSelect(item.id, item);
+          });
+        overlayShapeById.set(item.id, halo);
+      }
+
+      // 3. Clickable Cartographic Pin
+      const pin = gOverlayPins
+        .append('circle')
+        .attr('class', `overlay-pin kind-${overlayKind}`)
+        .attr('cx', item.xy[0])
+        .attr('cy', item.xy[1])
+        .attr('r', BASE_PIN_R)
+        .attr('data-id', item.id)
+        .on('mouseenter', () => updateHoverLabel(item.id, item.name))
+        .on('mouseleave', () => hoverPill.classList.remove('visible'))
+        .on('click', (event) => {
+          event.stopPropagation();
+          if (event.defaultPrevented) return;
+          onSelect(item.id, item);
+        });
+      overlayPinById.set(item.id, pin);
+    }
+  }
+
   let currentK = 1;
 
   // D3 Zoom & Pan
@@ -277,7 +371,9 @@ export function createInteractiveMap(container, options) {
       gRoot.attr('transform', transform.toString());
       const scaledR = Math.max(1.5, BASE_DOT_R / Math.pow(currentK, 0.72));
       gDots.selectAll('circle').attr('r', scaledR);
-      gBeacon.selectAll('circle').attr('r', Math.max(4, 10 / Math.pow(currentK, 0.7)));
+      const scaledPinR = Math.max(2.2, BASE_PIN_R / Math.pow(currentK, 0.68));
+      gOverlayPins.selectAll('circle').attr('r', scaledPinR);
+      gBeacon.selectAll('circle').attr('r', Math.max(4.5, 11 / Math.pow(currentK, 0.7)));
     });
 
   svg.call(zoom);
@@ -296,6 +392,8 @@ export function createInteractiveMap(container, options) {
     else featureStates.delete(id);
     applyStateClass(pathSelectionById.get(id), stateName);
     applyStateClass(dotSelectionById.get(id), stateName);
+    applyStateClass(overlayShapeById.get(id), stateName);
+    applyStateClass(overlayPinById.get(id), stateName);
   }
 
   const flashTimers = new Map();
@@ -304,15 +402,21 @@ export function createInteractiveMap(container, options) {
     if (flashTimers.has(id)) clearTimeout(flashTimers.get(id));
     applyStateClass(pathSelectionById.get(id), stateName);
     applyStateClass(dotSelectionById.get(id), stateName);
+    applyStateClass(overlayShapeById.get(id), stateName);
+    applyStateClass(overlayPinById.get(id), stateName);
     const t = setTimeout(() => {
-      applyStateClass(pathSelectionById.get(id), featureStates.get(id) || prev);
-      applyStateClass(dotSelectionById.get(id), featureStates.get(id) || prev);
+      const targetState = featureStates.get(id) || prev;
+      applyStateClass(pathSelectionById.get(id), targetState);
+      applyStateClass(dotSelectionById.get(id), targetState);
+      applyStateClass(overlayShapeById.get(id), targetState);
+      applyStateClass(overlayPinById.get(id), targetState);
       flashTimers.delete(id);
     }, durationMs);
     flashTimers.set(id, t);
   }
 
   function getPointForId(id) {
+    if (overlayPointById.has(id)) return overlayPointById.get(id);
     const dot = validDots.find((d) => d.id === id);
     if (dot) return dot.xy;
     const feat = featureById.get(id);

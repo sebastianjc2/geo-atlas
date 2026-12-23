@@ -14,6 +14,9 @@ import { mountNeighborsView } from './views/NeighborsView.js';
 import { mountDailyView } from './views/DailyView.js';
 import { mountAtlasView } from './views/AtlasView.js';
 import { mountProgressView } from './views/ProgressView.js';
+import { mountCitiesView } from './views/CitiesView.js';
+import { mountPhysicalView } from './views/PhysicalView.js';
+import { mountLandmarksView } from './views/LandmarksView.js';
 
 const ROUTES = {
   home: mountHomeView,
@@ -24,6 +27,9 @@ const ROUTES = {
   naming: mountNamingView,
   silhouette: mountSilhouetteView,
   neighbors: mountNeighborsView,
+  cities: mountCitiesView,
+  physical: mountPhysicalView,
+  landmarks: mountLandmarksView,
   daily: mountDailyView,
   atlas: mountAtlasView,
   progress: mountProgressView,
@@ -147,7 +153,19 @@ function renderRoute() {
     const navTarget = btn.dataset.nav;
     const isQuizHome =
       navTarget === 'home' &&
-      ['home', 'capitals', 'flags', 'map', 'regions', 'naming', 'silhouette', 'neighbors'].includes(route);
+      [
+        'home',
+        'capitals',
+        'flags',
+        'map',
+        'regions',
+        'naming',
+        'silhouette',
+        'neighbors',
+        'cities',
+        'physical',
+        'landmarks',
+      ].includes(route);
     btn.classList.toggle('active', navTarget === route || isQuizHome);
   });
 

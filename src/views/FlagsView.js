@@ -1,11 +1,14 @@
 import {
-  CONTINENTS,
   COUNTRIES,
   flagUrl,
-  getCountriesByContinent,
   pickDistractors,
   shuffle,
 } from '../data/geoLoader.js';
+import {
+  getCountriesForScope,
+  getScopeLabel,
+  renderScopePillsHtml,
+} from '../data/packs.js';
 import { matchesCandidateList } from '../utils/matching.js';
 import { formatDuration } from '../utils/geoMath.js';
 import {
@@ -16,7 +19,7 @@ import {
 import { renderQuizSummary } from '../components/QuizSummary.js';
 
 export function mountFlagsView(container, { navigate, params = {} }) {
-  let continent = params.weak ? 'Weak Spots' : 'World';
+  let scope = params.weak ? 'Weak Spots' : 'World';
   let mode = 'flag-to-country'; // 'flag-to-country' | 'country-to-flag' | 'type'
   let roundSize = 15;
 
@@ -35,8 +38,7 @@ export function mountFlagsView(container, { navigate, params = {} }) {
   }
 
   function getPool() {
-    if (continent === 'Weak Spots') return getWeakSpots('World').map((w) => w.country);
-    return getCountriesByContinent(continent);
+    return getCountriesForScope(scope, getWeakSpots('World'));
   }
 
   function renderSetup() {
@@ -54,20 +56,7 @@ export function mountFlagsView(container, { navigate, params = {} }) {
         </div>
 
         <div class="card setup-panel">
-          <div class="setup-row">
-            <div class="setup-label">Region / Continent</div>
-            <div class="pill-group" id="flag-continents">
-              ${CONTINENTS.map((c) => {
-                const cnt = getCountriesByContinent(c).length;
-                return `<button type="button" class="pill ${continent === c ? 'active' : ''}" data-continent="${c}">${c}<span class="pill-count">${cnt}</span></button>`;
-              }).join('')}
-              ${
-                weakCount > 0
-                  ? `<button type="button" class="pill ${continent === 'Weak Spots' ? 'active' : ''}" data-continent="Weak Spots">Weak Spots<span class="pill-count">${weakCount}</span></button>`
-                  : ''
-              }
-            </div>
-          </div>
+          ${renderScopePillsHtml(scope, { weakCount })}
 
           <div class="setup-row">
             <div class="setup-label">Quiz Mode</div>
@@ -103,9 +92,9 @@ export function mountFlagsView(container, { navigate, params = {} }) {
     `;
 
     container.querySelector('#flag-back').addEventListener('click', () => navigate('home'));
-    container.querySelectorAll('#flag-continents .pill').forEach((btn) => {
+    container.querySelectorAll('.scope-pills .pill').forEach((btn) => {
       btn.addEventListener('click', () => {
-        continent = btn.dataset.continent;
+        scope = btn.dataset.scope;
         renderSetup();
       });
     });
@@ -126,10 +115,11 @@ export function mountFlagsView(container, { navigate, params = {} }) {
 
   function startQuiz(customPool) {
     clearRuntime();
+    const scopeLabel = getScopeLabel(scope);
     const shuffled = shuffle(customPool);
     const limit = roundSize === 'All' ? shuffled.length : Math.min(roundSize, shuffled.length);
     const queue = shuffled.slice(0, limit);
-    const dPool = continent === 'Weak Spots' ? COUNTRIES : getCountriesByContinent(continent);
+    const dPool = scope === 'Weak Spots' ? COUNTRIES : getPool();
     const fullDistractorPool = dPool.length >= 6 ? dPool : COUNTRIES;
 
     let idx = 0;
@@ -145,7 +135,7 @@ export function mountFlagsView(container, { navigate, params = {} }) {
         recordQuizCompletion();
         const dur = Math.round((Date.now() - startTime) / 1000);
         renderQuizSummary(container, {
-          title: `Flags · ${continent}`,
+          title: `Flags · ${scopeLabel}`,
           score,
           total: queue.length,
           durationSec: dur,
@@ -172,7 +162,7 @@ export function mountFlagsView(container, { navigate, params = {} }) {
           <div class="quiz-header">
             <div class="quiz-header-left">
               <button type="button" class="btn btn-secondary btn-sm" id="flag-exit">&larr; Setup</button>
-              <h1 class="quiz-title">Flags · ${continent}</h1>
+              <h1 class="quiz-title">Flags · ${scopeLabel}</h1>
             </div>
             <div class="quiz-stats-bar">
               <div class="stat-pill"><span class="lbl">Q</span> ${idx + 1}/${queue.length}</div>

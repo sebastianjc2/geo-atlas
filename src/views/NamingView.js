@@ -1,11 +1,16 @@
 import {
-  CONTINENTS,
   COUNTRY_BY_ID,
   getCountriesByContinent,
   loadWorldFeatures,
   pickDistractors,
   shuffle,
 } from '../data/geoLoader.js';
+import {
+  getCountriesForScope,
+  getScopeLabel,
+  getScopeMapConfig,
+  renderScopePillsHtml,
+} from '../data/packs.js';
 import { createInteractiveMap } from '../components/InteractiveMap.js';
 import { renderQuizSummary } from '../components/QuizSummary.js';
 import { matchCountryInput, matchesCandidateList } from '../utils/matching.js';
@@ -13,7 +18,7 @@ import { formatDuration } from '../utils/geoMath.js';
 import { recordCountryAttempt, recordQuizCompletion } from '../store/progress.js';
 
 export function mountNamingView(container, { navigate }) {
-  let continent = 'Europe';
+  let scope = 'Europe';
   let subMode = 'fillin'; // 'fillin' | 'highlight-type' | 'highlight-mc'
   let roundSize = 20;
 
@@ -38,7 +43,7 @@ export function mountNamingView(container, { navigate }) {
 
   function renderSetup() {
     cleanup();
-    const pool = getCountriesByContinent(continent);
+    const pool = getCountriesForScope(scope);
 
     container.innerHTML = `
       <div class="animate-in">
@@ -50,15 +55,7 @@ export function mountNamingView(container, { navigate }) {
         </div>
 
         <div class="card setup-panel">
-          <div class="setup-row">
-            <div class="setup-label">Region / Continent</div>
-            <div class="pill-group" id="name-continents">
-              ${CONTINENTS.map((c) => {
-                const cnt = getCountriesByContinent(c).length;
-                return `<button type="button" class="pill ${continent === c ? 'active' : ''}" data-continent="${c}">${c}<span class="pill-count">${cnt}</span></button>`;
-              }).join('')}
-            </div>
-          </div>
+          ${renderScopePillsHtml(scope)}
 
           <div class="setup-row">
             <div class="setup-label">Quiz Format</div>
@@ -102,9 +99,9 @@ export function mountNamingView(container, { navigate }) {
     `;
 
     container.querySelector('#name-back').addEventListener('click', () => navigate('home'));
-    container.querySelectorAll('#name-continents .pill').forEach((btn) => {
+    container.querySelectorAll('.scope-pills .pill').forEach((btn) => {
       btn.addEventListener('click', () => {
-        continent = btn.dataset.continent;
+        scope = btn.dataset.scope;
         renderSetup();
       });
     });
@@ -128,6 +125,8 @@ export function mountNamingView(container, { navigate }) {
 
   async function startFillIn(pool) {
     cleanup();
+    const scopeLabel = getScopeLabel(scope);
+    const { continent: mapContinent, customBbox } = getScopeMapConfig(scope);
     const targetIds = new Set(pool.map((c) => c.id));
     const found = new Set();
     let ended = false;
@@ -138,7 +137,7 @@ export function mountNamingView(container, { navigate }) {
         <div class="quiz-header">
           <div class="quiz-header-left">
             <button type="button" class="btn btn-secondary btn-sm" id="name-exit">&larr; Setup</button>
-            <h1 class="quiz-title">Name Every Country · ${continent}</h1>
+            <h1 class="quiz-title">Name Every Country · ${scopeLabel}</h1>
           </div>
           <div class="quiz-stats-bar">
             <div class="stat-pill" id="fill-count">0 / ${pool.length}</div>
@@ -185,7 +184,8 @@ export function mountNamingView(container, { navigate }) {
     activeMap = createInteractiveMap(container.querySelector('#fill-map-host'), {
       featureCollection: worldFc,
       mode: 'world',
-      continent,
+      continent: mapContinent,
+      customBbox,
       targetIds,
       dots,
       showHoverNames: (id) => (found.has(id) || ended ? COUNTRY_BY_ID.get(id)?.name || null : null),
@@ -257,6 +257,8 @@ export function mountNamingView(container, { navigate }) {
 
   async function startHighlight(pool) {
     cleanup();
+    const scopeLabel = getScopeLabel(scope);
+    const { continent: mapContinent, customBbox } = getScopeMapConfig(scope);
     const shuffled = shuffle(pool);
     const limit = roundSize === 'All' ? shuffled.length : Math.min(roundSize, shuffled.length);
     const queue = shuffled.slice(0, limit);
@@ -268,7 +270,7 @@ export function mountNamingView(container, { navigate }) {
         <div class="quiz-header">
           <div class="quiz-header-left">
             <button type="button" class="btn btn-secondary btn-sm" id="hl-exit">&larr; Setup</button>
-            <h1 class="quiz-title">Name Highlighted · ${continent}</h1>
+            <h1 class="quiz-title">Name Highlighted · ${scopeLabel}</h1>
           </div>
           <div class="quiz-stats-bar">
             <div class="stat-pill" id="hl-progress">1 / ${queue.length}</div>
@@ -300,7 +302,8 @@ export function mountNamingView(container, { navigate }) {
     activeMap = createInteractiveMap(container.querySelector('#hl-map-host'), {
       featureCollection: worldFc,
       mode: 'world',
-      continent,
+      continent: mapContinent,
+      customBbox,
       targetIds,
       dots,
       showHoverNames: false,
@@ -331,7 +334,7 @@ export function mountNamingView(container, { navigate }) {
         recordQuizCompletion();
         const dur = Math.round((Date.now() - startTime) / 1000);
         renderQuizSummary(container, {
-          title: `Name Highlighted · ${continent}`,
+          title: `Name Highlighted · ${scopeLabel}`,
           score,
           total: queue.length,
           durationSec: dur,
@@ -361,7 +364,7 @@ export function mountNamingView(container, { navigate }) {
       activeMap.clearAllStates();
       activeMap.setFeatureState(target.id, 'active');
       if (target.needsDot) activeMap.setBeacon(target.id);
-      activeMap.focusOn(target.id, continent === 'World' ? 2.6 : 1.9);
+      activeMap.focusOn(target.id, mapContinent === 'World' ? 2.6 : 1.9);
 
       function finishStep(isCorrect) {
         answered = true;

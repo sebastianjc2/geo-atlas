@@ -580,6 +580,147 @@
   cursor: default;
 }
 
+.map-feature.overlay-base {
+  fill: var(--map-land);
+  stroke: var(--map-stroke-context);
+  stroke-width: 0.55;
+  cursor: default;
+}
+
+.overlay-line {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  transition: stroke 0.16s ease, stroke-width 0.16s ease;
+  pointer-events: none;
+}
+
+.overlay-line.kind-river {
+  stroke: #2c7fb8;
+  stroke-width: 2.6;
+}
+
+.overlay-line.kind-mountain {
+  stroke: #8c6244;
+  stroke-width: 3.2;
+  stroke-dasharray: 5 3;
+}
+
+.overlay-line-hit {
+  fill: none;
+  stroke: transparent;
+  stroke-width: 16;
+  vector-effect: non-scaling-stroke;
+  cursor: pointer;
+}
+
+.overlay-line.state-correct {
+  stroke: var(--map-correct);
+  stroke-width: 3.6;
+}
+
+.overlay-line.state-correct2 {
+  stroke: var(--map-correct-2);
+  stroke-width: 3.6;
+}
+
+.overlay-line.state-wrong,
+.overlay-line.state-hint {
+  stroke: var(--map-wrong);
+  stroke-width: 3.8;
+}
+
+.overlay-desert-halo {
+  fill: rgba(214, 154, 58, 0.28);
+  stroke: rgba(186, 124, 34, 0.65);
+  stroke-width: 1.2;
+  stroke-dasharray: 3 2;
+  vector-effect: non-scaling-stroke;
+  cursor: pointer;
+  transition: fill 0.16s ease, stroke 0.16s ease;
+}
+
+.overlay-desert-halo:hover {
+  fill: rgba(214, 154, 58, 0.45);
+}
+
+.overlay-desert-halo.state-correct {
+  fill: rgba(44, 138, 101, 0.35);
+  stroke: var(--map-correct);
+}
+
+.overlay-desert-halo.state-correct2 {
+  fill: rgba(216, 150, 46, 0.4);
+  stroke: var(--map-correct-2);
+}
+
+.overlay-desert-halo.state-wrong,
+.overlay-desert-halo.state-hint {
+  fill: rgba(200, 75, 49, 0.35);
+  stroke: var(--map-wrong);
+}
+
+.overlay-pin {
+  cursor: pointer;
+  fill: var(--surface);
+  stroke: var(--accent);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+  transition: fill 0.14s ease, stroke 0.14s ease;
+}
+
+.overlay-pin.kind-city {
+  fill: var(--surface);
+  stroke: var(--terracotta);
+}
+
+.overlay-pin.kind-landmark {
+  fill: var(--warning-soft);
+  stroke: var(--terracotta);
+}
+
+.overlay-pin.kind-water {
+  fill: var(--surface);
+  stroke: #1b6ca8;
+}
+
+.overlay-pin.kind-river {
+  fill: #e4f3fc;
+  stroke: #2c7fb8;
+}
+
+.overlay-pin.kind-mountain {
+  fill: #f6ebe1;
+  stroke: #8c6244;
+}
+
+.overlay-pin.kind-desert {
+  fill: #fdf2db;
+  stroke: #b97d22;
+}
+
+.overlay-pin:hover {
+  fill: var(--accent);
+  stroke: #ffffff;
+}
+
+.overlay-pin.state-correct {
+  fill: var(--map-correct);
+  stroke: #ffffff;
+}
+
+.overlay-pin.state-correct2 {
+  fill: var(--map-correct-2);
+  stroke: #ffffff;
+}
+
+.overlay-pin.state-wrong,
+.overlay-pin.state-hint {
+  fill: var(--map-wrong);
+  stroke: #ffffff;
+}
+
 .map-feature.interactive:hover {
   fill: var(--map-land-hover);
 }

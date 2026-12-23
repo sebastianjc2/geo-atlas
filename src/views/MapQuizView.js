@@ -1,11 +1,16 @@
 import {
-  CONTINENTS,
   COUNTRY_BY_ID,
   flagUrl,
   getCountriesByContinent,
   loadWorldFeatures,
   shuffle,
 } from '../data/geoLoader.js';
+import {
+  getCountriesForScope,
+  getScopeLabel,
+  getScopeMapConfig,
+  renderScopePillsHtml,
+} from '../data/packs.js';
 import { createInteractiveMap } from '../components/InteractiveMap.js';
 import { renderQuizSummary } from '../components/QuizSummary.js';
 import { formatDuration } from '../utils/geoMath.js';
@@ -16,7 +21,7 @@ import {
 } from '../store/progress.js';
 
 export function mountMapQuizView(container, { navigate, params = {} }) {
-  let continent = params.weak ? 'Weak Spots' : 'Europe';
+  let scope = params.weak ? 'Weak Spots' : 'Europe';
   let roundSize = 'All';
   let showFlagHint = true;
 
@@ -35,8 +40,7 @@ export function mountMapQuizView(container, { navigate, params = {} }) {
   }
 
   function getPool() {
-    if (continent === 'Weak Spots') return getWeakSpots('World').map((w) => w.country);
-    return getCountriesByContinent(continent);
+    return getCountriesForScope(scope, getWeakSpots('World'));
   }
 
   function renderSetup() {
@@ -54,20 +58,7 @@ export function mountMapQuizView(container, { navigate, params = {} }) {
         </div>
 
         <div class="card setup-panel">
-          <div class="setup-row">
-            <div class="setup-label">Map Region</div>
-            <div class="pill-group" id="map-continents">
-              ${CONTINENTS.map((c) => {
-                const cnt = getCountriesByContinent(c).length;
-                return `<button type="button" class="pill ${continent === c ? 'active' : ''}" data-continent="${c}">${c}<span class="pill-count">${cnt}</span></button>`;
-              }).join('')}
-              ${
-                weakCount > 0
-                  ? `<button type="button" class="pill ${continent === 'Weak Spots' ? 'active' : ''}" data-continent="Weak Spots">Weak Spots<span class="pill-count">${weakCount}</span></button>`
-                  : ''
-              }
-            </div>
-          </div>
+          ${renderScopePillsHtml(scope, { weakCount })}
 
           <div class="setup-row">
             <div class="setup-label">Session Length</div>
@@ -90,7 +81,7 @@ export function mountMapQuizView(container, { navigate, params = {} }) {
 
           <div class="setup-footer">
             <span style="color:var(--ink-secondary);font-size:0.9rem;">
-              3-strike helper: after 2 misses, a pulsing beacon reveals the target so you learn it. Scroll to zoom, drag to pan.
+              3-strike helper: after 2 misses, a pulsing beacon highlights the target in place. Scroll/pinch to zoom, drag to pan.
             </span>
             <button type="button" class="btn btn-primary btn-lg" id="map-start" ${pool.length === 0 ? 'disabled' : ''}>
               Start Map Quiz &rarr;
@@ -101,9 +92,9 @@ export function mountMapQuizView(container, { navigate, params = {} }) {
     `;
 
     container.querySelector('#map-back').addEventListener('click', () => navigate('home'));
-    container.querySelectorAll('#map-continents .pill').forEach((btn) => {
+    container.querySelectorAll('.scope-pills .pill').forEach((btn) => {
       btn.addEventListener('click', () => {
-        continent = btn.dataset.continent;
+        scope = btn.dataset.scope;
         renderSetup();
       });
     });
@@ -121,19 +112,24 @@ export function mountMapQuizView(container, { navigate, params = {} }) {
 
   async function startQuiz(customPool) {
     cleanup();
+    const scopeLabel = getScopeLabel(scope);
+    const { continent: mapContinent, customBbox } = getScopeMapConfig(scope);
     const shuffled = shuffle(customPool);
     const limit = roundSize === 'All' ? shuffled.length : Math.min(roundSize, shuffled.length);
     const queue = shuffled.slice(0, limit);
-    const mapContinent = continent === 'Weak Spots' ? 'World' : continent;
-    const regionCountries = getCountriesByContinent(mapContinent);
-    const targetIds = new Set(regionCountries.map((c) => c.id));
+
+    // For themed packs, make pack countries clickable; for continents/weak spots, use the region's countries
+    const clickableCountries = scope.startsWith('pack:')
+      ? customPool
+      : getCountriesByContinent(mapContinent);
+    const targetIds = new Set(clickableCountries.map((c) => c.id));
 
     container.innerHTML = `
       <div class="animate-in">
         <div class="quiz-header">
           <div class="quiz-header-left">
             <button type="button" class="btn btn-secondary btn-sm" id="map-exit">&larr; Setup</button>
-            <h1 class="quiz-title">Map Pinpoint · ${continent}</h1>
+            <h1 class="quiz-title">Map Pinpoint · ${scopeLabel}</h1>
           </div>
           <div class="quiz-stats-bar">
             <div class="stat-pill" id="map-progress">0 / ${queue.length}</div>
@@ -144,7 +140,7 @@ export function mountMapQuizView(container, { navigate, params = {} }) {
 
         <div class="card map-quiz-banner">
           <div class="map-target-box">
-            <img class="flag-img" id="map-target-flag" src="" alt="" width="44" height="33" style="${showFlagHint ? '' : 'display:none;'}" />
+            <img class="flag-img" id="map-target-flag" alt="" width="44" height="33" style="display:none;" />
             <div>
               <div class="map-target-label">Click on the map to locate</div>
               <div class="map-target-name" id="map-target-name">Loading map...</div>
@@ -188,7 +184,7 @@ export function mountMapQuizView(container, { navigate, params = {} }) {
         recordQuizCompletion();
         const dur = Math.round((Date.now() - startTime) / 1000);
         renderQuizSummary(container, {
-          title: `Map Pinpoint · ${continent}`,
+          title: `Map Pinpoint · ${scopeLabel}`,
           subtitle: 'Scored on first-try accuracy',
           score: firstTryScore,
           total: queue.length,
@@ -216,7 +212,7 @@ export function mountMapQuizView(container, { navigate, params = {} }) {
       activeMap.setBeacon(null);
     }
 
-    const dots = regionCountries
+    const dots = clickableCountries
       .filter((c) => c.needsDot)
       .map((c) => ({
         id: c.id,
@@ -228,6 +224,7 @@ export function mountMapQuizView(container, { navigate, params = {} }) {
       featureCollection: worldFc,
       mode: 'world',
       continent: mapContinent,
+      customBbox,
       targetIds,
       dots,
       showHoverNames: (id) => (foundIds.has(id) ? COUNTRY_BY_ID.get(id)?.name || null : null),
